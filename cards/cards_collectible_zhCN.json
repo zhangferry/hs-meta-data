@@ -8258,7 +8258,7 @@
     "name": "克苏恩，帝国之眼",
     "rarity": "LEGENDARY",
     "set": "BE",
-    "text": "<b>古神</b>\n如果你在本局对战中触发了克苏恩的全部4个技能，本随从的技能效果变为四倍。",
+    "text": "<b>古神</b>\n如果你在本局对战中触发了克苏恩的全部4个技能，本随从的技能效果\n变为四倍。",
     "type": "MINION"
   },
   {
@@ -9646,6 +9646,7 @@
     "dbfId": 129935,
     "elite": true,
     "flavor": "你想怎么卸甲，和平方式，还是暴力方式。",
+    "hasDiamondSkin": true,
     "health": 6,
     "id": "BE_557",
     "mechanics": [
@@ -10940,8 +10941,8 @@
     "dbfId": 129818,
     "flavor": "跟着它，准没错。",
     "health": 2,
-    "howToEarn": "参与特殊活动以获得该奖励。",
-    "howToEarnGolden": "参与特殊活动以获得该奖励。",
+    "howToEarn": "打开<i>黑暗帝国的统治</i>卡牌包后可解锁。",
+    "howToEarnGolden": "打开<i>黑暗帝国的统治</i>金色包后可解锁。",
     "id": "BE_EVENT_103",
     "mechanics": [
       "BATTLECRY"
@@ -10955,6 +10956,107 @@
     "set": "EVENT",
     "text": "<b>战吼：</b>抽两张牌。在你使用其中一张后，弃掉另一张。",
     "type": "MINION"
+  },
+  {
+    "artist": "Danny Beck",
+    "attack": 2,
+    "cardClass": "PALADIN",
+    "collectible": true,
+    "cost": 3,
+    "dbfId": 132666,
+    "flavor": "我直到被<b>腐蚀</b>以后才见到光明。可那时候，光明对我来说，除了刺眼，什么都不是。",
+    "health": 4,
+    "howToEarn": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>卡牌包获得。",
+    "howToEarnGolden": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>金色包获得。",
+    "id": "BE_EVENT_104",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "最初的被腐蚀者",
+    "rarity": "EPIC",
+    "referencedTags": [
+      "CORRUPT",
+      "DISCOVER"
+    ],
+    "set": "EVENT",
+    "text": "<b>战吼：</b>如果你在本牌在你手中时使用过法力值消耗更高的牌，<b>发现</b>一张来自过去的任意<b>已腐蚀</b>的牌。",
+    "type": "MINION"
+  },
+  {
+    "artist": "Gabor Szikszai",
+    "attack": 6,
+    "cardClass": "MAGE",
+    "collectible": true,
+    "cost": 6,
+    "dbfId": 132665,
+    "flavor": "后来把那个大转轮卖给了一个古怪的侏儒，他好像要在暗月岛上开个什么粉丝俱乐部之类的东西。",
+    "health": 6,
+    "howToEarn": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>卡牌包获得。",
+    "howToEarnGolden": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>金色包获得。",
+    "id": "BE_EVENT_105",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "堕落的霍鲁萨斯",
+    "rarity": "EPIC",
+    "set": "EVENT",
+    "text": "<b>战吼：</b>在本局对战中，如果你使用过<b>古神</b>，转动尤格-萨隆的命运之轮。",
+    "type": "MINION"
+  },
+  {
+    "artist": "Mooncolony",
+    "cardClass": "DRUID",
+    "collectible": true,
+    "cost": 4,
+    "dbfId": 132663,
+    "flavor": "为了向你展示奥术封印的威力，我把这块墓碑锯成了两截！",
+    "howToEarn": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>卡牌包获得。",
+    "howToEarnGolden": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>金色包获得。",
+    "id": "BE_EVENT_106",
+    "name": "奥术封印",
+    "rarity": "EPIC",
+    "set": "EVENT",
+    "spellSchool": "ARCANE",
+    "text": "获得一个空的法力水晶。如果你的套牌中有克苏恩，选择并触发一项它的技能。",
+    "type": "SPELL"
+  },
+  {
+    "artist": "Gabor Szikszai",
+    "attack": 3,
+    "cardClass": "WARRIOR",
+    "collectible": true,
+    "cost": 3,
+    "dbfId": 132533,
+    "flavor": "说真的，为了上古之神的力量，这点牺牲算不了什么。",
+    "health": 3,
+    "howToEarn": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>卡牌包获得。",
+    "howToEarnGolden": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>金色包获得。",
+    "id": "BE_EVENT_107",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "帝国余孽",
+    "rarity": "EPIC",
+    "set": "EVENT",
+    "text": "<b>战吼：</b>消耗3点护甲值，选择并触发一项克苏恩的技能。",
+    "type": "MINION"
+  },
+  {
+    "artist": "Leroy Steinmann",
+    "cardClass": "ROGUE",
+    "collectible": true,
+    "cost": 4,
+    "dbfId": 132536,
+    "flavor": "又来……",
+    "howToEarn": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>卡牌包获得。",
+    "howToEarnGolden": "可通过活动获得，或者在活动结束一周后打开<i>黑暗帝国的统治</i>金色包获得。",
+    "id": "BE_EVENT_108",
+    "name": "上古之神的低语",
+    "rarity": "EPIC",
+    "set": "EVENT",
+    "spellSchool": "SHADOW",
+    "text": "在本局对战中，你的<b>古神</b>的法力值消耗减少（2）点。抽两张牌。",
+    "type": "SPELL"
   },
   {
     "artist": "Alex Horley Orlandelli",
@@ -25996,7 +26098,7 @@
     "dbfId": 69740,
     "flavor": "有时眼神也可以杀人。",
     "howToEarn": "与恶魔猎手职业一同解锁。",
-    "howToEarnGolden": "通过制作获得。",
+    "howToEarnGolden": "使用恶魔猎手赢得250场对战后解锁。",
     "id": "CORE_BT_801",
     "mechanics": [
       "LIFESTEAL",
@@ -81611,6 +81713,19 @@
     "type": "HERO"
   },
   {
+    "artist": "Luke Mancini",
+    "cardClass": "SHAMAN",
+    "collectible": true,
+    "dbfId": 133233,
+    "health": 30,
+    "heroPowerDbfId": 66933,
+    "id": "HERO_02cg",
+    "name": "古神克星托里姆",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "N. Saviori & Mooncolony",
     "cardClass": "SHAMAN",
     "collectible": true,
@@ -81620,6 +81735,19 @@
     "id": "HERO_02ck",
     "name": "子弹风暴奥拉基尔",
     "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "I. Fomin & R. Kamen",
+    "cardClass": "SHAMAN",
+    "collectible": true,
+    "dbfId": 136337,
+    "health": 30,
+    "heroPowerDbfId": 66933,
+    "id": "HERO_02cz",
+    "name": "滑雪的拉格纳罗斯",
+    "rarity": "LEGENDARY",
     "set": "HERO_SKINS",
     "type": "HERO"
   },
@@ -82516,6 +82644,19 @@
     "heroPowerDbfId": 66931,
     "id": "HERO_03cd",
     "name": "赏金猎人艾德温",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "Thunder Fire Studio",
+    "cardClass": "ROGUE",
+    "collectible": true,
+    "dbfId": 133332,
+    "health": 30,
+    "heroPowerDbfId": 133333,
+    "id": "HERO_03ch",
+    "name": "莉莉安·沃斯",
     "rarity": "FREE",
     "set": "HERO_SKINS",
     "type": "HERO"
@@ -85344,6 +85485,19 @@
     "type": "HERO"
   },
   {
+    "artist": "Mooncolony",
+    "cardClass": "DRUID",
+    "collectible": true,
+    "dbfId": 133222,
+    "health": 30,
+    "heroPowerDbfId": 135178,
+    "id": "HERO_06cd",
+    "name": "星界尤格-萨隆",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "Will Murai",
     "cardClass": "DRUID",
     "collectible": true,
@@ -86332,6 +86486,19 @@
     "type": "HERO"
   },
   {
+    "artist": "Angelo Bortolini",
+    "cardClass": "WARLOCK",
+    "collectible": true,
+    "dbfId": 133226,
+    "health": 30,
+    "heroPowerDbfId": 133227,
+    "id": "HERO_07ci",
+    "name": "塞特斯",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "Sergey Tsvelykh",
     "cardClass": "WARLOCK",
     "collectible": true,
@@ -86353,6 +86520,19 @@
     "heroPowerDbfId": 64686,
     "id": "HERO_07d",
     "name": "恩佐斯",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "Allan Arello",
+    "cardClass": "WARLOCK",
+    "collectible": true,
+    "dbfId": 136350,
+    "health": 30,
+    "heroPowerDbfId": 66935,
+    "id": "HERO_07di",
+    "name": "大典狱官拉法姆",
     "rarity": "FREE",
     "set": "HERO_SKINS",
     "type": "HERO"
@@ -88416,6 +88596,19 @@
     "type": "HERO"
   },
   {
+    "artist": "Mooncolony",
+    "cardClass": "PRIEST",
+    "collectible": true,
+    "dbfId": 136336,
+    "health": 30,
+    "heroPowerDbfId": 66929,
+    "id": "HERO_09dp",
+    "name": "至高天域泽瑞拉",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "Samche Chen",
     "cardClass": "PRIEST",
     "collectible": true,
@@ -89937,6 +90130,32 @@
     "type": "HERO"
   },
   {
+    "artist": "Kevin Sidharta",
+    "cardClass": "DEATHKNIGHT",
+    "collectible": true,
+    "dbfId": 133232,
+    "health": 30,
+    "heroPowerDbfId": 100116,
+    "id": "HERO_11bo",
+    "name": "萨隆铁蚀达里安",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "Mooncolony",
+    "cardClass": "DEATHKNIGHT",
+    "collectible": true,
+    "dbfId": 133263,
+    "health": 30,
+    "heroPowerDbfId": 133264,
+    "id": "HERO_11br",
+    "name": "黑锋怀特迈恩",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "N. Saviori & Mooncolony",
     "cardClass": "DEATHKNIGHT",
     "collectible": true,
@@ -90243,7 +90462,7 @@
     "health": 30,
     "heroPowerDbfId": 99218,
     "id": "HERO_11y",
-    "name": "蒸汽朋克兰纳瑟尔",
+    "name": "蒸汽朋克兰娜瑟尔",
     "rarity": "FREE",
     "set": "HERO_SKINS",
     "type": "HERO"
@@ -95128,8 +95347,7 @@
     "id": "JAIL_734",
     "mechanics": [
       "BATTLECRY",
-      "DISCOVER",
-      "TAUNT"
+      "DISCOVER"
     ],
     "name": "魂狱破坏者",
     "rarity": "EPIC",
@@ -138821,12 +139039,13 @@
     "flavor": "这是西芙。这是玛里苟斯。他们不是同一个人。即便他们有着相似的法术伤害，相似的颜色，但他们真的不是同一个人。",
     "health": 6,
     "id": "TTN_071",
-    "name": "西芙",
-    "rarity": "LEGENDARY",
-    "referencedTags": [
+    "mechanics": [
       "SPELLPOWER"
     ],
+    "name": "西芙",
+    "rarity": "LEGENDARY",
     "set": "TITANS",
+    "spellDamage": 1,
     "text": "<b>法术伤害+1</b>\n<i>（在本局对战中，你每施放过一个派系的法术都会提升！）</i>",
     "type": "MINION"
   },

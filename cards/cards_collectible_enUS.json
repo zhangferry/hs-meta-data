@@ -8204,7 +8204,7 @@
     "name": "Mogu Warmaster",
     "rarity": "EPIC",
     "set": "BE",
-    "text": "After you play a neutral card,& your next spell costs (1) less this turn.",
+    "text": "After you play a Neutral card,& your next spell costs (1) less this turn.",
     "type": "MINION"
   },
   {
@@ -8299,7 +8299,7 @@
       "DEATHRATTLE"
     ],
     "set": "BE",
-    "text": "[x]<b>Old God</b>\nCost (1) less for each\n<b>Deathrattle</b> minion you've\n   summoned this game.",
+    "text": "[x]<b>Old God</b>\nCosts (1) less for each\n<b>Deathrattle</b> minion you've\n   summoned this game.",
     "type": "MINION"
   },
   {
@@ -8310,7 +8310,7 @@
     "cost": 10,
     "dbfId": 128132,
     "elite": true,
-    "flavor": "M.O.T.H.E.R HAS ARRIVED!",
+    "flavor": "M.O.T.H.E.R. HAS ARRIVED!",
     "health": 7,
     "howToEarn": "Unlocked after completing the starter quests.",
     "howToEarnGolden": "Earnable after purchasing the <i>Reign of the Black Empire</i> Tavern Pass.",
@@ -8405,7 +8405,7 @@
       "DISCOVER"
     ],
     "set": "BE",
-    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a spell.\nTransform it into a 3/3\nweapon of the same cost that\ncasts it each attack.",
+    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a spell.\nTransform it into a 3/3\nweapon of the same Cost that\ncasts it each attack.",
     "type": "MINION"
   },
   {
@@ -8580,7 +8580,7 @@
     "name": "Amitut, Keeper of Amitus",
     "rarity": "LEGENDARY",
     "set": "BE",
-    "text": "<b>Taunt</b>. <b>Battlecry:</b> For each Holy spell in your deck, shuffle in a copy with <b>Cast when Drawn</b>.",
+    "text": "<b>Taunt</b>. <b>Battlecry:</b> For each Holy spell in your deck, shuffle in a copy with <b>Casts When Drawn</b>.",
     "type": "MINION"
   },
   {
@@ -8986,7 +8986,7 @@
     "name": "Blade of The Black Empire",
     "rarity": "LEGENDARY",
     "set": "BE",
-    "text": "[x]At the end of your turn, if you\nhave cast a Shadow spell,\nthe enemy takes fatigue.\nOtherwise you do.",
+    "text": "[x]At the end of your turn, if you\nhave cast a Shadow spell,\nthe enemy takes Fatigue.\nOtherwise you do.",
     "type": "WEAPON"
   },
   {
@@ -9019,7 +9019,7 @@
     "collectible": true,
     "cost": 2,
     "dbfId": 131294,
-    "flavor": "We need more sand for this build. What are the cords to the desert again?",
+    "flavor": "We need more sand for this build. What are the coords to the desert again?",
     "health": 2,
     "id": "BE_229",
     "mechanics": [
@@ -9648,6 +9648,7 @@
     "dbfId": 129935,
     "elite": true,
     "flavor": "You can lose your armor the easy way, or the hard way.",
+    "hasDiamondSkin": true,
     "health": 6,
     "id": "BE_557",
     "mechanics": [
@@ -10204,7 +10205,7 @@
     "cost": 10,
     "dbfId": 130765,
     "elite": true,
-    "flavor": "to survive. As Kronn tended to his wounds, Y'Shaarj plotted its revenge. Therezane and Neptulon",
+    "flavor": "to survive. As Kronn tended to his wounds, Y'Shaarj plotted its revenge. Therazane and Neptulon",
     "health": 6,
     "id": "BE_732",
     "mechanics": [
@@ -10379,7 +10380,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "BE",
-    "text": "While in your hand, this transforms after you play\na card with a rune.",
+    "text": "While in your hand, this transforms after you play\na card with a Rune.",
     "type": "MINION"
   },
   {
@@ -10861,7 +10862,7 @@
     "cost": 6,
     "dbfId": 131418,
     "faction": "HORDE",
-    "flavor": "Wanna know why you're internet went out again? It's because this ran off with the Cat Cable!",
+    "flavor": "Wanna know why your internet went out again? It's because this ran off with the Cat Cable!",
     "health": 6,
     "howToEarnGolden": "Earnable on <i>Reign of the Black Empire</i> Reward Track.",
     "id": "BE_999",
@@ -10942,8 +10943,8 @@
     "dbfId": 129818,
     "flavor": "Follow it, surely nothing will go wrong.",
     "health": 2,
-    "howToEarn": "Obtainable by participating in a special event.",
-    "howToEarnGolden": "Obtainable by participating in a special event.",
+    "howToEarn": "Earnable after opening a <i>Reign of the Black Empire</i> card pack.",
+    "howToEarnGolden": "Earnable after opening a golden <i>Reign of the Black Empire</i> card pack.",
     "id": "BE_EVENT_103",
     "mechanics": [
       "BATTLECRY"
@@ -10957,6 +10958,107 @@
     "set": "EVENT",
     "text": "<b>Battlecry:</b> Draw two cards. After you play one,\ndiscard the other.",
     "type": "MINION"
+  },
+  {
+    "artist": "Danny Beck",
+    "attack": 2,
+    "cardClass": "PALADIN",
+    "collectible": true,
+    "cost": 3,
+    "dbfId": 132666,
+    "flavor": "I didn’t see the light until I was already <b>Corrupted</b>. And by then, it was nothing to me but blinding.",
+    "health": 4,
+    "howToEarn": "Earnable from an event or 1 week after it concludes by opening a <i>Reign of the Black Empire</i> card pack.",
+    "howToEarnGolden": "Earnable from an event or 1 week after it concludes by opening a golden <i>Reign of the Black Empire</i> card pack.",
+    "id": "BE_EVENT_104",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "The First Corrupted",
+    "rarity": "EPIC",
+    "referencedTags": [
+      "CORRUPT",
+      "DISCOVER"
+    ],
+    "set": "EVENT",
+    "text": "[x]<b>Battlecry</b>: If you've played a\nhigher Cost card while holding\nthis, <b>Discover</b> any <b>Corrupted</b>\ncard from the past.",
+    "type": "MINION"
+  },
+  {
+    "artist": "Gabor Szikszai",
+    "attack": 6,
+    "cardClass": "MAGE",
+    "collectible": true,
+    "cost": 6,
+    "dbfId": 132665,
+    "flavor": "Eventully sold the wheel to an eccentric gnome looking to start up some kind of fan club over on Darkmoon Isle.",
+    "health": 6,
+    "howToEarn": "Earnable from an event or 1 week after it concludes by opening a <i>Reign of the Black Empire</i> card pack.",
+    "howToEarnGolden": "Earnable from an event or 1 week after it concludes by opening a golden <i>Reign of the Black Empire</i> card pack.",
+    "id": "BE_EVENT_105",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Fallen Horusath",
+    "rarity": "EPIC",
+    "set": "EVENT",
+    "text": "<b>Battlecry</b>: If you've played an\n<b>Old God</b> this game, spin the Wheel of Yogg-Saron.",
+    "type": "MINION"
+  },
+  {
+    "artist": "Mooncolony",
+    "cardClass": "DRUID",
+    "collectible": true,
+    "cost": 4,
+    "dbfId": 132663,
+    "flavor": "To show you the power of Arcane Seal. I SAWED THIS TOMB IN HALF!",
+    "howToEarn": "Earnable from an event or 1 week after it concludes by opening a <i>Reign of the Black Empire</i> card pack.",
+    "howToEarnGolden": "Earnable from an event or 1 week after it concludes by opening a golden <i>Reign of the Black Empire</i> card pack.",
+    "id": "BE_EVENT_106",
+    "name": "Arcane Seal",
+    "rarity": "EPIC",
+    "set": "EVENT",
+    "spellSchool": "ARCANE",
+    "text": "[x]Gain an empty Mana Crystal.\nIf C'Thun started in\nyour deck, choose one of\nits abilities to trigger.",
+    "type": "SPELL"
+  },
+  {
+    "artist": "Gabor Szikszai",
+    "attack": 3,
+    "cardClass": "WARRIOR",
+    "collectible": true,
+    "cost": 3,
+    "dbfId": 132533,
+    "flavor": "Honestly, not too bad of a sacrifice to make for the power of an Old God.",
+    "health": 3,
+    "howToEarn": "Earnable from an event or 1 week after it concludes by opening a <i>Reign of the Black Empire</i> card pack.",
+    "howToEarnGolden": "Earnable from an event or 1 week after it concludes by opening a golden <i>Reign of the Black Empire</i> card pack.",
+    "id": "BE_EVENT_107",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Remnant of the Empire",
+    "rarity": "EPIC",
+    "set": "EVENT",
+    "text": "<b>Battlecry:</b> Spend 3 Armor to choose a C'Thun ability to trigger.",
+    "type": "MINION"
+  },
+  {
+    "artist": "Leroy Steinmann",
+    "cardClass": "ROGUE",
+    "collectible": true,
+    "cost": 4,
+    "dbfId": 132536,
+    "flavor": "Say that again…",
+    "howToEarn": "Earnable from an event or 1 week after it concludes by opening a <i>Reign of the Black Empire</i> card pack.",
+    "howToEarnGolden": "Earnable from an event or 1 week after it concludes by opening a golden <i>Reign of the Black Empire</i> card pack.",
+    "id": "BE_EVENT_108",
+    "name": "Whispers of the Old Gods",
+    "rarity": "EPIC",
+    "set": "EVENT",
+    "spellSchool": "SHADOW",
+    "text": "Your <b>Old Gods</b> cost (2) less this game. Draw 2 cards.",
+    "type": "SPELL"
   },
   {
     "artist": "Alex Horley Orlandelli",
@@ -26015,7 +26117,7 @@
     "dbfId": 69740,
     "flavor": "Sometimes looks CAN kill.",
     "howToEarn": "Unlocked with the Demon Hunter class.",
-    "howToEarnGolden": "Obtained by crafting.",
+    "howToEarnGolden": "Unlocked after winning 250 games as Demon Hunter.",
     "id": "CORE_BT_801",
     "mechanics": [
       "LIFESTEAL",
@@ -81644,6 +81746,19 @@
     "type": "HERO"
   },
   {
+    "artist": "Luke Mancini",
+    "cardClass": "SHAMAN",
+    "collectible": true,
+    "dbfId": 133233,
+    "health": 30,
+    "heroPowerDbfId": 66933,
+    "id": "HERO_02cg",
+    "name": "Godslayer Thorim",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "N. Saviori & Mooncolony",
     "cardClass": "SHAMAN",
     "collectible": true,
@@ -81653,6 +81768,19 @@
     "id": "HERO_02ck",
     "name": "Bulletstorm Al'Akir",
     "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "I. Fomin & R. Kamen",
+    "cardClass": "SHAMAN",
+    "collectible": true,
+    "dbfId": 136337,
+    "health": 30,
+    "heroPowerDbfId": 66933,
+    "id": "HERO_02cz",
+    "name": "Ski Ragnaros",
+    "rarity": "LEGENDARY",
     "set": "HERO_SKINS",
     "type": "HERO"
   },
@@ -82549,6 +82677,19 @@
     "heroPowerDbfId": 66931,
     "id": "HERO_03cd",
     "name": "Bounty Hunter Edwin",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "Thunder Fire Studio",
+    "cardClass": "ROGUE",
+    "collectible": true,
+    "dbfId": 133332,
+    "health": 30,
+    "heroPowerDbfId": 133333,
+    "id": "HERO_03ch",
+    "name": "Lilian Voss",
     "rarity": "FREE",
     "set": "HERO_SKINS",
     "type": "HERO"
@@ -85377,6 +85518,19 @@
     "type": "HERO"
   },
   {
+    "artist": "Mooncolony",
+    "cardClass": "DRUID",
+    "collectible": true,
+    "dbfId": 133222,
+    "health": 30,
+    "heroPowerDbfId": 135178,
+    "id": "HERO_06cd",
+    "name": "Celestial Yogg-Saron",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "Will Murai",
     "cardClass": "DRUID",
     "collectible": true,
@@ -86365,6 +86519,19 @@
     "type": "HERO"
   },
   {
+    "artist": "Angelo Bortolini",
+    "cardClass": "WARLOCK",
+    "collectible": true,
+    "dbfId": 133226,
+    "health": 30,
+    "heroPowerDbfId": 133227,
+    "id": "HERO_07ci",
+    "name": "Setesh",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "Sergey Tsvelykh",
     "cardClass": "WARLOCK",
     "collectible": true,
@@ -86386,6 +86553,19 @@
     "heroPowerDbfId": 64686,
     "id": "HERO_07d",
     "name": "N'Zoth",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "Allan Arello",
+    "cardClass": "WARLOCK",
+    "collectible": true,
+    "dbfId": 136350,
+    "health": 30,
+    "heroPowerDbfId": 66935,
+    "id": "HERO_07di",
+    "name": "Arch-Warden Rafaam",
     "rarity": "FREE",
     "set": "HERO_SKINS",
     "type": "HERO"
@@ -88449,6 +88629,19 @@
     "type": "HERO"
   },
   {
+    "artist": "Mooncolony",
+    "cardClass": "PRIEST",
+    "collectible": true,
+    "dbfId": 136336,
+    "health": 30,
+    "heroPowerDbfId": 66929,
+    "id": "HERO_09dp",
+    "name": "Empyreal Xyrella",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
     "artist": "Samche Chen",
     "cardClass": "PRIEST",
     "collectible": true,
@@ -89965,6 +90158,32 @@
     "heroPowerDbfId": 100116,
     "id": "HERO_11bm",
     "name": "Ancient Arthas",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "Kevin Sidharta",
+    "cardClass": "DEATHKNIGHT",
+    "collectible": true,
+    "dbfId": 133232,
+    "health": 30,
+    "heroPowerDbfId": 100116,
+    "id": "HERO_11bo",
+    "name": "Saronite Corrupted Darion",
+    "rarity": "FREE",
+    "set": "HERO_SKINS",
+    "type": "HERO"
+  },
+  {
+    "artist": "Mooncolony",
+    "cardClass": "DEATHKNIGHT",
+    "collectible": true,
+    "dbfId": 133263,
+    "health": 30,
+    "heroPowerDbfId": 133264,
+    "id": "HERO_11br",
+    "name": "Ebon Blade Whitemane",
     "rarity": "FREE",
     "set": "HERO_SKINS",
     "type": "HERO"
@@ -95162,8 +95381,7 @@
     "id": "JAIL_734",
     "mechanics": [
       "BATTLECRY",
-      "DISCOVER",
-      "TAUNT"
+      "DISCOVER"
     ],
     "name": "Hellraiser",
     "rarity": "EPIC",
@@ -138866,12 +139084,13 @@
     "flavor": "She is Sif. He is Malygos. They are not the same person. They may have similar spell damage, they may have similar colors but they are different nonetheless.",
     "health": 6,
     "id": "TTN_071",
-    "name": "Sif",
-    "rarity": "LEGENDARY",
-    "referencedTags": [
+    "mechanics": [
       "SPELLPOWER"
     ],
+    "name": "Sif",
+    "rarity": "LEGENDARY",
     "set": "TITANS",
+    "spellDamage": 1,
     "text": "<b>Spell Damage +1</b>\n<i>(Improved by each\nspell school you've cast this game!)</i>",
     "type": "MINION"
   },

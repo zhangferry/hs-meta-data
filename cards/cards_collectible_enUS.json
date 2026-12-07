@@ -3975,7 +3975,7 @@
       "FREEZE"
     ],
     "set": "ALTERAC_VALLEY",
-    "text": "[x]<b>Battlecry:</b> For each Frost\nspell you've cast this game,\nsummon a 3/4 Elemental\nthat <b>Freezes</b>.@ <i>(@)</i>",
+    "text": "[x]<b>Battlecry:</b> For each Frost\nspell you've cast this game,\nsummon a 3/4 Elemental\nthat <b>Freezes</b>. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -4922,7 +4922,7 @@
     ],
     "rarity": "COMMON",
     "set": "ALTERAC_VALLEY",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Summon two\n2/4 Cubs with <b>Taunt</b>.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Summon two\n2/4 Cubs with <b>Taunt</b>.",
     "type": "MINION"
   },
   {
@@ -6365,7 +6365,7 @@
     ],
     "rarity": "RARE",
     "set": "THE_BARRENS",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Restore #8 Health\nto all friendly characters.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Restore #8 Health\nto all friendly characters.",
     "type": "MINION"
   },
   {
@@ -6423,7 +6423,7 @@
     "name": "Priest of An'she",
     "rarity": "EPIC",
     "set": "THE_BARRENS",
-    "text": "<b>Taunt</b>. <b>Battlecry:</b> If you've restored Health this turn,& gain +3/+3.",
+    "text": "<b>Taunt</b>. <b>Battlecry:</b> If you've restored Health this turn, gain +3/+3.",
     "type": "MINION"
   },
   {
@@ -7180,7 +7180,7 @@
     "name": "Barak Kodobane",
     "rarity": "LEGENDARY",
     "set": "THE_BARRENS",
-    "text": "[x]<b>Battlecry:</b>& Draw a 1, 2,\n  and 3-Cost spell.",
+    "text": "[x]<b>Battlecry:</b> Draw a 1, 2,\n  and 3-Cost spell.",
     "type": "MINION"
   },
   {
@@ -7782,7 +7782,7 @@
       "LIFESTEAL"
     ],
     "set": "THE_BARRENS",
-    "text": "[x]After you cast a Holy spell,&\n summon a 2/2 Medic\nwith <b>Lifesteal</b>.",
+    "text": "[x]After you cast a Holy spell,\n summon a 2/2 Medic\nwith <b>Lifesteal</b>.",
     "type": "MINION"
   },
   {
@@ -8204,7 +8204,7 @@
     "name": "Mogu Warmaster",
     "rarity": "EPIC",
     "set": "BE",
-    "text": "After you play a Neutral card,& your next spell costs (1) less this turn.",
+    "text": "After you play a Neutral card, your next spell costs (1) less this turn.",
     "type": "MINION"
   },
   {
@@ -8624,7 +8624,7 @@
       "DISCOVER"
     ],
     "set": "BE",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a spell to put on top of your deck. It costs (2) less.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a spell to put on top of your deck. It costs (2) less.",
     "type": "MINION"
   },
   {
@@ -8648,7 +8648,7 @@
     ],
     "rarity": "COMMON",
     "set": "BE",
-    "text": "<b>Battlecry and Deathrattle:</b>& Give adjacent minions +2/+2.",
+    "text": "<b>Battlecry and Deathrattle:</b> Give adjacent minions +2/+2.",
     "type": "MINION"
   },
   {
@@ -8667,7 +8667,7 @@
     "name": "Sundancer",
     "rarity": "COMMON",
     "set": "BE",
-    "text": "At the end of your turn,&\nget a 2-Cost Blessing\nthat gives +2/+3.",
+    "text": "At the end of your turn,\nget a 2-Cost Blessing\nthat gives +2/+3.",
     "type": "MINION"
   },
   {
@@ -8839,7 +8839,7 @@
     "name": "Gargantuan Slitherer",
     "rarity": "COMMON",
     "set": "BE",
-    "text": "<b>Taunt</b>\n<b>Battlecry:</b>& Choose a C'Thun\nability to trigger.",
+    "text": "<b>Taunt</b>\n<b>Battlecry:</b> Choose a C'Thun\nability to trigger.",
     "type": "MINION"
   },
   {
@@ -8864,7 +8864,7 @@
     ],
     "rarity": "RARE",
     "set": "BE",
-    "text": "[x]<b>Reborn</b>\n<b>Deathrattle:</b>& Give all\nminions in your hand\n+1 Attack.",
+    "text": "[x]<b>Reborn</b>\n<b>Deathrattle:</b> Give all\nminions in your hand\n+1 Attack.",
     "type": "MINION"
   },
   {
@@ -9127,7 +9127,7 @@
     ],
     "rarity": "COMMON",
     "set": "BE",
-    "text": "After you play a minion,& gain +1 Health.",
+    "text": "After you play a minion, gain +1 Health.",
     "type": "MINION"
   },
   {
@@ -9147,7 +9147,7 @@
     "name": "Astral Mediator",
     "rarity": "RARE",
     "set": "BE",
-    "text": "<b>Battlecry and Deathrattle:</b>& Cast a random\n3-Cost spell.",
+    "text": "<b>Battlecry and Deathrattle:</b> Cast a random\n3-Cost spell.",
     "type": "MINION"
   },
   {
@@ -9244,7 +9244,7 @@
     ],
     "rarity": "RARE",
     "set": "BE",
-    "text": "[x]<b>Outcast and Deathrattle:</b>&\nGet a random <b>Outcast</b> card.",
+    "text": "[x]<b>Outcast and Deathrattle:</b>\nGet a random <b>Outcast</b> card.",
     "type": "MINION"
   },
   {
@@ -9280,7 +9280,7 @@
     "name": "Icebelt Magi",
     "rarity": "EPIC",
     "set": "BE",
-    "text": "<b>Battlecry:</b> Draw two cards.\nFor each that isn't a\nminion,& summon a 3/6 Water Elemental.",
+    "text": "<b>Battlecry:</b> Draw two cards.\nFor each that isn't a\nminion, summon a 3/6 Water Elemental.",
     "type": "MINION"
   },
   {
@@ -9503,7 +9503,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "BE",
-    "text": "[x]<b>Battlecry:</b>& Your next spell\nof each school casts twice.",
+    "text": "[x]<b>Battlecry:</b> Your next spell\nof each school casts twice.",
     "type": "MINION"
   },
   {
@@ -9526,7 +9526,7 @@
       "RUSH"
     ],
     "set": "BE",
-    "text": "After your hero\nattacks,& summon two\n2/2 Elementals with <b>Rush</b>.",
+    "text": "After your hero\nattacks, summon two\n2/2 Elementals with <b>Rush</b>.",
     "type": "WEAPON"
   },
   {
@@ -9569,7 +9569,7 @@
     ],
     "rarity": "RARE",
     "set": "BE",
-    "text": "<b>Battlecry:</b> Summon two copies of this. <b>Deathrattle:</b>& Deal 3 damage to a random enemy.",
+    "text": "<b>Battlecry:</b> Summon two copies of this. <b>Deathrattle:</b> Deal 3 damage to a random enemy.",
     "type": "MINION"
   },
   {
@@ -9589,7 +9589,7 @@
     "name": "Flamespitter",
     "rarity": "COMMON",
     "set": "BE",
-    "text": "After your hero attacks,& get an 'Overdrive'.",
+    "text": "After your hero attacks, get an 'Overdrive'.",
     "type": "WEAPON"
   },
   {
@@ -9763,7 +9763,6 @@
     "attack": 3,
     "cardClass": "DEMONHUNTER",
     "collectible": true,
-    "collectionText": "[x]<b>Battlecry</b>: If 5 friendly \nminions died this turn, your\n<b>Rush</b> minions have <b>Charge</b>\nthis game. <i>({0} left!)</i>",
     "cost": 5,
     "dbfId": 130117,
     "elite": true,
@@ -9784,7 +9783,7 @@
       "RUSH"
     ],
     "set": "BE",
-    "text": "[x]<b>Battlecry</b>: If 5 friendly \nminions died this turn, your\n<b>Rush</b> minions have <b>Charge</b>\nthis game. <i>({0} left!)</i>@[x]<b>Battlecry</b>: If 5 friendly \nminions died this turn, your\n<b>Rush</b> minions have <b>Charge</b>\nthis game. <i>(Ready)</i>@[x]<b>Battlecry</b>: If 5 friendly \nminions died this turn, your\n<b>Rush</b> minions have <b>Charge</b>\nthis game.",
+    "text": "[x]<b>Battlecry</b>: If 5 friendly \nminions died this turn, your\n<b>Rush</b> minions have <b>Charge</b>\nthis game. <i>(5 left!)</i>",
     "type": "MINION"
   },
   {
@@ -9852,7 +9851,7 @@
     "name": "Tol'vir Vanguard",
     "rarity": "COMMON",
     "set": "BE",
-    "text": "<b>Taunt</b>\n<b>Battlecry and Deathrattle:</b>&\n Gain 3 Armor.",
+    "text": "<b>Taunt</b>\n<b>Battlecry and Deathrattle:</b>\n Gain 3 Armor.",
     "type": "MINION"
   },
   {
@@ -9917,7 +9916,7 @@
     ],
     "rarity": "COMMON",
     "set": "BE",
-    "text": "After you play a minion,& draw a card.",
+    "text": "After you play a minion, draw a card.",
     "type": "MINION"
   },
   {
@@ -10056,7 +10055,7 @@
       "COMBO"
     ],
     "set": "BE",
-    "text": "After you play a <b>Combo</b> card,& deal 3 damage to a random enemy.",
+    "text": "After you play a <b>Combo</b> card, deal 3 damage to a random enemy.",
     "type": "MINION"
   },
   {
@@ -10194,7 +10193,7 @@
       "DEATHRATTLE"
     ],
     "set": "BE",
-    "text": "<b>Battlecry</b>:& Gain\nthe <b>Deathrattles</b> of adjacent minions.",
+    "text": "<b>Battlecry</b>: Gain\nthe <b>Deathrattles</b> of adjacent minions.",
     "type": "MINION"
   },
   {
@@ -10262,7 +10261,7 @@
     ],
     "rarity": "RARE",
     "set": "BE",
-    "text": "<b>Battlecry:</b>& Summon a\ncopy of this at the end\nof this turn.",
+    "text": "<b>Battlecry:</b> Summon a\ncopy of this at the end\nof this turn.",
     "type": "MINION"
   },
   {
@@ -10303,7 +10302,7 @@
       "unholy": 1
     },
     "set": "BE",
-    "text": "<b>Deathrattle:</b> Summon\ntwo random 1-Cost\nminions.& Give your minions +3 Attack.",
+    "text": "<b>Deathrattle:</b> Summon\ntwo random 1-Cost\nminions. Give your minions +3 Attack.",
     "type": "MINION"
   },
   {
@@ -10388,7 +10387,6 @@
     "attack": 10,
     "cardClass": "NEUTRAL",
     "collectible": true,
-    "collectionText": "[x]<b>Old God.</b> <b>Battlecry:</b> If you've\nspent 30 Mana on minions\nthis game, gain <b>Immune</b>\nfor 1 turn. <i>({0} left!)</i>",
     "cost": 9,
     "dbfId": 131851,
     "elite": true,
@@ -10404,7 +10402,7 @@
       "IMMUNE"
     ],
     "set": "BE",
-    "text": "[x]<b>Old God.</b> <b>Battlecry:</b> If you've\nspent 30 Mana on minions\nthis game, gain <b>Immune</b>\nfor 1 turn. <i>({0} left!)</i>@[x]<b>Old God.</b> <b>Battlecry:</b> If you've\nspent 30 mana on minions\nthis game, gain <b>Immune</b>\nfor 1 turn. <i>(Ready!)</i>@[x]<b>Old God.</b> <b>Battlecry:</b> If you've\nspent 30 mana on\nminions this game, gain\n<b>Immune</b> for 1 turn.",
+    "text": "[x]<b>Old God.</b> <b>Battlecry:</b> If you've\nspent 30 Mana on minions\nthis game, gain <b>Immune</b>\nfor 1 turn. <i>(30 left!)</i>",
     "type": "MINION"
   },
   {
@@ -10505,7 +10503,7 @@
       "RUSH"
     ],
     "set": "BE",
-    "text": "<b>Taunt</b>. <b>Battlecry:</b> Summon\na {0}/{1} Beast with <b>Rush</b>.\n<i>(It has the opposite stats of this minion!)</i>",
+    "text": "<b>Taunt</b>. <b>Battlecry:</b> Summon\na 5/2 Beast with <b>Rush</b>.\n<i>(It has the opposite stats of this minion!)</i>",
     "type": "MINION"
   },
   {
@@ -10586,7 +10584,7 @@
     ],
     "rarity": "COMMON",
     "set": "BE",
-    "text": "<b>Battlecry:</b>& Give your\nhero this minion's\nAttack this turn.",
+    "text": "<b>Battlecry:</b> Give your\nhero this minion's\nAttack this turn.",
     "type": "MINION"
   },
   {
@@ -10630,7 +10628,7 @@
     ],
     "rarity": "RARE",
     "set": "BE",
-    "text": "<b>Taunt</b>\n<b>Deathrattle:</b>& Draw\ncards equal to this\nminion's Attack.",
+    "text": "<b>Taunt</b>\n<b>Deathrattle:</b> Draw\ncards equal to this\nminion's Attack.",
     "type": "MINION"
   },
   {
@@ -10655,7 +10653,7 @@
     ],
     "rarity": "COMMON",
     "set": "BE",
-    "text": "<b>Taunt</b>, <b>Reborn</b>\n<b>Deathrattle:</b>& Restore #3 Health to your hero.",
+    "text": "<b>Taunt</b>, <b>Reborn</b>\n<b>Deathrattle:</b> Restore #3 Health to your hero.",
     "type": "MINION"
   },
   {
@@ -10699,7 +10697,7 @@
     ],
     "set": "BE",
     "spellSchool": "SHADOW",
-    "text": "At the start of your next turn,& summon three 3/1 Shredclaws with <b>Rush</b>.~GAMEPLAY ASPROXY BE 873",
+    "text": "At the start of your next turn, summon three 3/1 Shredclaws with <b>Rush</b>.",
     "type": "SPELL"
   },
   {
@@ -10740,7 +10738,7 @@
     ],
     "rarity": "COMMON",
     "set": "BE",
-    "text": "<b><b>Taunt</b>\n</b> <b>Deathrattle:</b>& Summon\n4 Mana worth of random Mechs.",
+    "text": "<b><b>Taunt</b>\n</b> <b>Deathrattle:</b> Summon\n4 Mana worth of random Mechs.",
     "type": "MINION"
   },
   {
@@ -10787,7 +10785,7 @@
       "TAUNT"
     ],
     "set": "BE",
-    "text": "[x]<b>Battlecry:</b> Deal 6 damage\nto a minion. If it survives,&\n  gain +6 Health and <b>Taunt</b>.  ~GAMEPLAY ASPROXY BE 994",
+    "text": "[x]<b>Battlecry:</b> Deal 6 damage\nto a minion. If it survives,\n  gain +6 Health and <b>Taunt</b>.  ",
     "type": "MINION"
   },
   {
@@ -10807,7 +10805,7 @@
     "name": "Frontline Ironborn",
     "rarity": "EPIC",
     "set": "BE",
-    "text": "[x]After an enemy minion dies\non your turn,& gain +2/+2 and\na random <b>Bonus Effect</b>.",
+    "text": "[x]After an enemy minion dies\non your turn, gain +2/+2 and\na random <b>Bonus Effect</b>.",
     "type": "MINION"
   },
   {
@@ -10826,7 +10824,7 @@
     "name": "Proto-Pandaren",
     "rarity": "EPIC",
     "set": "BE",
-    "text": "After a card enters your hand <i>except from this</i>,&\ngive both players a random spell.~GAMEPLAY ASPROXY BE 997",
+    "text": "After a card enters your hand <i>except from this</i>,\ngive both players a random spell.",
     "type": "MINION"
   },
   {
@@ -10851,7 +10849,7 @@
     ],
     "rarity": "RARE",
     "set": "BE",
-    "text": "<b>Elusive</b>\nAfter this takes damage,& destroy a random enemy minion.",
+    "text": "<b>Elusive</b>\nAfter this takes damage, destroy a random enemy minion.",
     "type": "MINION"
   },
   {
@@ -10877,7 +10875,7 @@
     ],
     "rarity": "COMMON",
     "set": "BE",
-    "text": "At the start of EVERY player's turn,& attack a random enemy.",
+    "text": "At the start of EVERY player's turn, attack a random enemy.",
     "type": "MINION"
   },
   {
@@ -11969,7 +11967,7 @@
     "name": "Astromancer",
     "rarity": "EPIC",
     "set": "BOOMSDAY",
-    "text": "[x]<b>Battlecry:</b>& Summon a\nrandom minion with Cost\nequal to your hand size.",
+    "text": "[x]<b>Battlecry:</b> Summon a\nrandom minion with Cost\nequal to your hand size.",
     "type": "MINION"
   },
   {
@@ -14711,7 +14709,7 @@
     "name": "Starscryer",
     "rarity": "COMMON",
     "set": "BLACK_TEMPLE",
-    "text": "<b>Deathrattle:</b>& Draw a spell.",
+    "text": "<b>Deathrattle:</b> Draw a spell.",
     "type": "MINION"
   },
   {
@@ -16449,7 +16447,7 @@
     "name": "Netherwalker",
     "rarity": "COMMON",
     "set": "BLACK_TEMPLE",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a Demon.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a Demon.",
     "type": "MINION"
   },
   {
@@ -16543,7 +16541,7 @@
     ],
     "rarity": "COMMON",
     "set": "DEMON_HUNTER_INITIATE",
-    "text": "After your hero attacks,& gain +1 Attack.",
+    "text": "After your hero attacks, gain +1 Attack.",
     "type": "MINION"
   },
   {
@@ -16656,7 +16654,7 @@
     "name": "Raging Felscreamer",
     "rarity": "RARE",
     "set": "DEMON_HUNTER_INITIATE",
-    "text": "<b>Battlecry:</b>& The next Demon you play costs (2) less.",
+    "text": "<b>Battlecry:</b> The next Demon you play costs (2) less.",
     "type": "MINION"
   },
   {
@@ -16698,7 +16696,7 @@
     "rarity": "RARE",
     "set": "DEMON_HUNTER_INITIATE",
     "spellSchool": "SHADOW",
-    "text": "Draw a card for each friendly minion that died this turn.@ <i>(@)</i>",
+    "text": "Draw a card for each friendly minion that died this turn. <i>(0)</i>",
     "type": "SPELL"
   },
   {
@@ -16753,7 +16751,7 @@
     "name": "Crimson Sigil Runner",
     "rarity": "COMMON",
     "set": "BLACK_TEMPLE",
-    "text": "<b>Outcast:</b>& Draw a card.",
+    "text": "<b>Outcast:</b> Draw a card.",
     "type": "MINION"
   },
   {
@@ -16909,7 +16907,7 @@
     ],
     "rarity": "RARE",
     "set": "BLACK_TEMPLE",
-    "text": "At the end of your turn,& deal 6 damage randomly split among all enemies.",
+    "text": "At the end of your turn, deal 6 damage randomly split among all enemies.",
     "type": "MINION"
   },
   {
@@ -17001,7 +16999,7 @@
     ],
     "rarity": "EPIC",
     "set": "DEMON_HUNTER_INITIATE",
-    "text": "[x]<b>Taunt</b>\nAfter this is attacked,&\n deal 1 damage to\nall enemies.",
+    "text": "[x]<b>Taunt</b>\nAfter this is attacked,\n deal 1 damage to\nall enemies.",
     "type": "MINION"
   },
   {
@@ -18002,7 +18000,7 @@
     "name": "SI:7 Supplier",
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Stealth</b>\nAfter this attacks,&\ndraw a card.",
+    "text": "<b>Stealth</b>\nAfter this attacks,\ndraw a card.",
     "type": "MINION"
   },
   {
@@ -18045,7 +18043,7 @@
     "name": "Mathias Shaw",
     "rarity": "LEGENDARY",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b><b>Stealth</b>.</b> Whenever a friendly\n<b><b>Stealth</b>ed</b> minion attacks,&\nreduce the Cost of a random\n   card in your hand by (3).",
+    "text": "[x]<b><b>Stealth</b>.</b> Whenever a friendly\n<b><b>Stealth</b>ed</b> minion attacks,\nreduce the Cost of a random\n   card in your hand by (3).",
     "type": "MINION"
   },
   {
@@ -18553,7 +18551,7 @@
     ],
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "Whenever you spend your last Mana Crystal,&\ngain +1/+1.",
+    "text": "Whenever you spend your last Mana Crystal,\ngain +1/+1.",
     "type": "MINION"
   },
   {
@@ -18561,7 +18559,6 @@
     "attack": 2,
     "cardClass": "DRUID",
     "collectible": true,
-    "collectionText": "[x]<b>Battlecry:</b> Gain a temporary\nMana Crystal. If you spent 4\nMana while holding this, it's\n   permanent. <i>({0} left!)</i>",
     "cost": 2,
     "dbfId": 122967,
     "flavor": "A Mana spent is a Mana earned.",
@@ -18573,7 +18570,7 @@
     "name": "Felwood Treant",
     "rarity": "RARE",
     "set": "CATACLYSM",
-    "text": "[x]<b>Battlecry:</b> Gain a temporary\nMana Crystal. If you spent 4\nMana while holding this, it's\n   permanent. <i>({0} left!)</i>@[x]<b>Battlecry:</b> Gain a temporary\nMana Crystal. If you spent 4\nMana while holding this, it's\n   permanent. <i>(Ready!)</i>@[x]<b>Battlecry:</b> Gain a temporary\nMana Crystal. If you spent\n4 Mana while holding this,\nit's permanent.",
+    "text": "[x]<b>Battlecry:</b> Gain a temporary\nMana Crystal. If you spent 4\nMana while holding this, it's\n   permanent. <i>(4 left!)</i>",
     "type": "MINION"
   },
   {
@@ -18581,7 +18578,6 @@
     "attack": 4,
     "cardClass": "DRUID",
     "collectible": true,
-    "collectionText": "[x]<b>Battlecry:</b> Get two 3/3\nWhelps with <b>Taunt</b>. If you spent\n8 Mana while holding this,\nsummon them. <i>({0} left!)</i>",
     "cost": 4,
     "dbfId": 122968,
     "flavor": "A watched brood never hatches!",
@@ -18600,7 +18596,7 @@
       "TAUNT"
     ],
     "set": "CATACLYSM",
-    "text": "[x]<b>Battlecry:</b> Get two 3/3\nWhelps with <b>Taunt</b>. If you spent\n8 Mana while holding this,\nsummon them. <i>({0} left!)</i>@[x]<b>Battlecry:</b> Get two 3/3\nWhelps with <b>Taunt</b>. If you spent\n8 Mana while holding this,\nsummon them. <i>(Ready!)</i>@[x]<b>Battlecry:</b> Get two 3/3\nWhelps with <b>Taunt</b>. If you\nspent 8 Mana while holding\nthis, summon them.",
+    "text": "[x]<b>Battlecry:</b> Get two 3/3\nWhelps with <b>Taunt</b>. If you spent\n8 Mana while holding this,\nsummon them. <i>(8 left!)</i>",
     "type": "MINION"
   },
   {
@@ -18624,14 +18620,13 @@
     ],
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "<b>Elusive</b>\nAt the end of your\nturn,& give your other\nminions +1/+1.",
+    "text": "<b>Elusive</b>\nAt the end of your\nturn, give your other\nminions +1/+1.",
     "type": "MINION"
   },
   {
     "artist": "Bima Kusuma",
     "cardClass": "DRUID",
     "collectible": true,
-    "collectionText": "[x]Summon two 2/2\nTreants. Give your\nminions \"<b>Deathrattle:</b>\n  Summon a 2/2 Treant.\"",
     "cost": 4,
     "dbfId": 122971,
     "flavor": "Let's circle back after we've played more cards.",
@@ -18718,7 +18713,6 @@
     "attack": 4,
     "cardClass": "DRUID",
     "collectible": true,
-    "collectionText": "[x]<b>Battlecry:</b> Fill your hand with\nrandom Dragons. If you spent\n25 Mana while holding this,\nthey cost (1). <i>({0} left!)</i>",
     "cost": 8,
     "dbfId": 122978,
     "elite": true,
@@ -18735,7 +18729,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "CATACLYSM",
-    "text": "[x]<b>Battlecry:</b> Fill your hand with\nrandom Dragons. If you spent\n25 Mana while holding this,\nthey cost (1). <i>({0} left!)</i>@[x]<b>Battlecry:</b> Fill your hand with\nrandom Dragons. If you spent\n25 Mana while holding this,\nthey cost (1). <i>(Ready!)</i>@[x]<b>Battlecry:</b> Fill your hand with\nrandom Dragons. If you spent\n25 Mana while holding\nthis, they cost (1).",
+    "text": "[x]<b>Battlecry:</b> Fill your hand with\nrandom Dragons. If you spent\n25 Mana while holding this,\nthey cost (1). <i>(25 left!)</i>",
     "type": "MINION"
   },
   {
@@ -19042,7 +19036,6 @@
       "DEMONHUNTER"
     ],
     "collectible": true,
-    "collectionText": "[x]<b>Battlecry:</b> Choose {0}\n|4(Cataclysm,Cataclysms) to unleash!\n<i><b>Herald</b> twice to upgrade.</i>",
     "cost": 10,
     "dbfId": 125467,
     "elite": true,
@@ -19056,7 +19049,7 @@
     "name": "Deathwing, Worldbreaker",
     "rarity": "LEGENDARY",
     "set": "CATACLYSM",
-    "text": "[x]<b>Battlecry:</b> Choose {0}\nCataclysm to unleash!\n<i><b>Herald</b> twice to upgrade.</i>@[x]<b>Battlecry:</b> Choose {0}\n|4(Cataclysm,Cataclysms) to unleash!\n<i><b>Herald</b> once to upgrade.</i>@[x]<b>Battlecry:</b> Choose {0}\n|4(Cataclysm,Cataclysms) to unleash!",
+    "text": "[x]<b>Battlecry:</b> Choose 1\nCataclysm to unleash!\n<i><b>Herald</b> twice to upgrade.</i>",
     "type": "HERO"
   },
   {
@@ -19223,7 +19216,7 @@
     "name": "Twilight Egg",
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "[x]<b>Deathrattle:</b> Summon a\n{0}/{1} Whelp. <i>(Gains +1/+1\n  at the start of your turns!)  </i>",
+    "text": "[x]<b>Deathrattle:</b> Summon a\n2/1 Whelp. <i>(Gains +1/+1\n  at the start of your turns!)  </i>",
     "type": "MINION"
   },
   {
@@ -19307,7 +19300,7 @@
     "name": "The Black Blood",
     "rarity": "LEGENDARY",
     "set": "CATACLYSM",
-    "text": "[x]<b>Colossal +3. </b>\nAfter you restore Health\nto a character,& attack a\nrandom enemy minion.",
+    "text": "[x]<b>Colossal +3. </b>\nAfter you restore Health\nto a character, attack a\nrandom enemy minion.",
     "type": "MINION"
   },
   {
@@ -19376,7 +19369,7 @@
     ],
     "rarity": "RARE",
     "set": "CATACLYSM",
-    "text": "<b><b>Lifesteal</b>\nBattlecry:</b>& Deal 4 damage to this minion.",
+    "text": "<b><b>Lifesteal</b>\nBattlecry:</b> Deal 4 damage to this minion.",
     "type": "MINION"
   },
   {
@@ -19399,14 +19392,13 @@
     ],
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "At the end of your turn,\nif this is at full Health,&\n gain +3 Health.",
+    "text": "At the end of your turn,\nif this is at full Health,\n gain +3 Health.",
     "type": "MINION"
   },
   {
     "artist": "Grafit Studio",
     "cardClass": "PRIEST",
     "collectible": true,
-    "collectionText": "Give a friendly minion\n+2/+3 and <b>Elusive</b>.\nSummon a copy of it.",
     "cost": 4,
     "dbfId": 122874,
     "flavor": "I know the card halves fit\n'cause I watched them break apart",
@@ -19527,7 +19519,7 @@
       "SPELLPOWER"
     ],
     "set": "CATACLYSM",
-    "text": "[x]<b>Battlecry:</b>& Give all spells\nin your hand and deck\n<b>Spell Damage +1.</b>",
+    "text": "[x]<b>Battlecry:</b> Give all spells\nin your hand and deck\n<b>Spell Damage +1.</b>",
     "type": "MINION"
   },
   {
@@ -19556,7 +19548,7 @@
       "unholy": 0
     },
     "set": "CATACLYSM",
-    "text": "[x]<b>Deathrattle:</b>& Get a\n2-Cost spell that deals\nthis minion's Attack\ndamage.",
+    "text": "[x]<b>Deathrattle:</b> Get a\n2-Cost spell that deals\nthis minion's Attack\ndamage.",
     "type": "MINION"
   },
   {
@@ -19633,7 +19625,7 @@
       "unholy": 1
     },
     "set": "CATACLYSM",
-    "text": "[x]<b>Rush</b>\n  Whenever this attacks,&\nrefresh Mana Crystals equal\n   to this minion's Attack.",
+    "text": "[x]<b>Rush</b>\n  Whenever this attacks,\nrefresh Mana Crystals equal\n   to this minion's Attack.",
     "type": "MINION"
   },
   {
@@ -19751,7 +19743,7 @@
     ],
     "rarity": "RARE",
     "set": "CATACLYSM",
-    "text": "[x]At the end of your turn,&\nget a random Holy spell.\nReduce its Cost by (3).",
+    "text": "[x]At the end of your turn,\nget a random Holy spell.\nReduce its Cost by (3).",
     "type": "MINION"
   },
   {
@@ -19771,7 +19763,7 @@
     "name": "Scalebreaker Bulwark",
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "[x]At the end of your\nturn,& deal 2 damage\nto all enemies.",
+    "text": "[x]At the end of your\nturn, deal 2 damage\nto all enemies.",
     "type": "MINION"
   },
   {
@@ -19797,7 +19789,7 @@
       "DIVINE_SHIELD"
     ],
     "set": "CATACLYSM",
-    "text": "[x]At the end of your\nturn,& summon a 6/6\nElemental Dragon with\n<b>Divine Shield</b>.",
+    "text": "[x]At the end of your\nturn, summon a 6/6\nElemental Dragon with\n<b>Divine Shield</b>.",
     "type": "MINION"
   },
   {
@@ -19832,14 +19824,13 @@
     "name": "Bronze Redeemer",
     "rarity": "EPIC",
     "set": "CATACLYSM",
-    "text": "At the end of your\nturn,& summon a Dragon\nwith stats equal to this minion's.",
+    "text": "At the end of your\nturn, summon a Dragon\nwith stats equal to this minion's.",
     "type": "MINION"
   },
   {
     "artist": "BOSi Studio",
     "cardClass": "PALADIN",
     "collectible": true,
-    "collectionText": "Summon two 4/2 Drakes. Give your minions +1 Attack and <b>Divine Shield</b>.",
     "cost": 4,
     "dbfId": 123139,
     "flavor": "First, we're going to board zones A through C, then take off, loop around the airport just for fun, come back down, then Economy can board.",
@@ -19912,7 +19903,7 @@
     "rarity": "EPIC",
     "set": "CATACLYSM",
     "spellDamage": 1,
-    "text": "[x]<b>Spell Damage +1</b>\n<b>Battlecry:</b> If you dealt\ndamage with a spell this turn,&\n summon a copy of this.",
+    "text": "[x]<b>Spell Damage +1</b>\n<b>Battlecry:</b> If you dealt\ndamage with a spell this turn,\n summon a copy of this.",
     "type": "MINION"
   },
   {
@@ -19936,7 +19927,7 @@
     ],
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a\n1-Cost spell from any class.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a\n1-Cost spell from any class.",
     "type": "MINION"
   },
   {
@@ -19974,7 +19965,7 @@
     ],
     "rarity": "RARE",
     "set": "CATACLYSM",
-    "text": "The first time you deal damage with a spell each turn,& gain +2 Attack.",
+    "text": "The first time you deal damage with a spell each turn, gain +2 Attack.",
     "type": "MINION"
   },
   {
@@ -19999,14 +19990,13 @@
     ],
     "rarity": "LEGENDARY",
     "set": "CATACLYSM",
-    "text": "[x]<b>Colossal +2</b>\nAt the end of your turn,&\ndeal 3 damage to all\nother minions.",
+    "text": "[x]<b>Colossal +2</b>\nAt the end of your turn,\ndeal 3 damage to all\nother minions.",
     "type": "MINION"
   },
   {
     "artist": "Tee Fuyuan",
     "cardClass": "MAGE",
     "collectible": true,
-    "collectionText": "[x]Deal $4 damage.\n Deal $2 damage to\n all enemies.",
     "cost": 4,
     "dbfId": 123692,
     "flavor": "Super excited to combo this with ERROR_MISPLACED_CARD",
@@ -20271,7 +20261,7 @@
     ],
     "set": "CATACLYSM",
     "spellSchool": "FEL",
-    "text": "At the start of your\nnext turn,& summon a 3/3 Naga with <b>Taunt</b>.~GAMEPLAY ASPROXY CATA 528",
+    "text": "At the start of your\nnext turn, summon a 3/3 Naga with <b>Taunt</b>.",
     "type": "SPELL"
   },
   {
@@ -20335,7 +20325,6 @@
     "attack": 2,
     "cardClass": "HUNTER",
     "collectible": true,
-    "collectionText": "<b>Colossal +99</b>\nSummon any leftover appendages when there is room. <i>({0} left!)</i>",
     "cost": 7,
     "dbfId": 122865,
     "elite": true,
@@ -20454,7 +20443,7 @@
     ],
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "<b>Battlecry:</b>& Get a random\nDragon that costs\n(3) or less.",
+    "text": "<b>Battlecry:</b> Get a random\nDragon that costs\n(3) or less.",
     "type": "MINION"
   },
   {
@@ -21096,7 +21085,7 @@
     ],
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "<b>Deathrattle:</b>& Summon two random 4-Cost minions.",
+    "text": "<b>Deathrattle:</b> Summon two random 4-Cost minions.",
     "type": "MINION"
   },
   {
@@ -21227,7 +21216,6 @@
     "artist": "Mooncolony",
     "cardClass": "HUNTER",
     "collectible": true,
-    "collectionText": "Draw 3 minions.\nGive minions in your\nhand +2/+2.",
     "cost": 4,
     "dbfId": 121757,
     "flavor": "DrakeDash was key in delivering victory against Al'Akir.",
@@ -21344,7 +21332,7 @@
     ],
     "rarity": "RARE",
     "set": "CATACLYSM",
-    "text": "At the end of your turn,& deal 4 damage to the enemy hero.",
+    "text": "At the end of your turn, deal 4 damage to the enemy hero.",
     "type": "MINION"
   },
   {
@@ -21372,7 +21360,7 @@
       "COLOSSAL"
     ],
     "set": "EVENT",
-    "text": "<b>Battlecry:</b>& Get a random <b>Colossal</b> minion\nfrom the past.",
+    "text": "<b>Battlecry:</b> Get a random <b>Colossal</b> minion\nfrom the past.",
     "type": "MINION"
   },
   {
@@ -21931,7 +21919,7 @@
       "TAUNT"
     ],
     "set": "GANGS",
-    "text": "<b>Battlecry:</b> Summon a{1} {0} <b>Jade Golem</b>. Give it <b>Taunt</b>.",
+    "text": "<b>Battlecry:</b> Summon a{1} {0} <b>Jade Golem</b>. Give it <b>Taunt</b>. ",
     "type": "MINION"
   },
   {
@@ -23594,6 +23582,7 @@
     "attack": 2,
     "cardClass": "SHAMAN",
     "collectible": true,
+    "collectionText": "<b>Battlecry:</b> Summon a <b>Jade Golem</b>.\n<b><b>Overload</b>:</b> (1)",
     "cost": 2,
     "dbfId": 40529,
     "durability": 0,
@@ -23611,7 +23600,7 @@
       "JADE_GOLEM"
     ],
     "set": "GANGS",
-    "text": "<b>Battlecry:</b> Summon a{1} {0} <b>Jade Golem</b>.\n<b><b>Overload</b>:</b> (1)0<b>Battlecry:</b> Summon a <b>Jade Golem</b>.\n<b><b>Overload</b>:</b> (1)",
+    "text": "<b>Battlecry:</b> Summon a{1} {0} <b>Jade Golem</b>.\n<b><b>Overload</b>:</b> (1)",
     "type": "WEAPON"
   },
   {
@@ -23694,7 +23683,7 @@
     "name": "Grimestreet Outfitter",
     "rarity": "COMMON",
     "set": "GANGS",
-    "text": "<b>Battlecry:</b>& Give all minions in your hand +1/+1.",
+    "text": "<b>Battlecry:</b> Give all minions in your hand +1/+1.",
     "type": "MINION"
   },
   {
@@ -23815,7 +23804,7 @@
     "name": "Shaku, the Collector",
     "rarity": "LEGENDARY",
     "set": "GANGS",
-    "text": "[x]<b>Stealth</b>\nWhenever this attacks,&\n add a card from another\nclass to your hand.",
+    "text": "[x]<b>Stealth</b>\nWhenever this attacks,\n add a card from another\nclass to your hand.",
     "type": "MINION"
   },
   {
@@ -23835,7 +23824,7 @@
     "name": "Dirty Rat",
     "rarity": "EPIC",
     "set": "GANGS",
-    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b>& Your opponent\nsummons a random minion\nfrom their hand.",
+    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b> Your opponent\nsummons a random minion\nfrom their hand.",
     "type": "MINION"
   },
   {
@@ -24702,7 +24691,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Summon two\n2/4 Cubs with <b>Taunt</b>.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Summon two\n2/4 Cubs with <b>Taunt</b>.",
     "type": "MINION"
   },
   {
@@ -24729,7 +24718,7 @@
     ],
     "rarity": "RARE",
     "set": "CORE",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Restore #8 Health\nto all friendly characters.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Restore #8 Health\nto all friendly characters.",
     "type": "MINION"
   },
   {
@@ -24774,7 +24763,7 @@
     "name": "Priest of An'she",
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "<b>Taunt</b>. <b>Battlecry:</b> If you've restored Health this turn,& gain +3/+3.",
+    "text": "<b>Taunt</b>. <b>Battlecry:</b> If you've restored Health this turn, gain +3/+3.",
     "type": "MINION"
   },
   {
@@ -24866,7 +24855,7 @@
     "name": "Barak Kodobane",
     "rarity": "LEGENDARY",
     "set": "CORE_HIDDEN",
-    "text": "[x]<b>Battlecry:</b>& Draw a 1, 2,\n  and 3-Cost spell.",
+    "text": "[x]<b>Battlecry:</b> Draw a 1, 2,\n  and 3-Cost spell.",
     "type": "MINION"
   },
   {
@@ -24932,7 +24921,7 @@
       "LIFESTEAL"
     ],
     "set": "CORE",
-    "text": "[x]After you cast a Holy spell,&\n summon a 2/2 Medic\nwith <b>Lifesteal</b>.",
+    "text": "[x]After you cast a Holy spell,\n summon a 2/2 Medic\nwith <b>Lifesteal</b>.",
     "type": "MINION"
   },
   {
@@ -25095,7 +25084,7 @@
     "name": "Astromancer",
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "[x]<b>Battlecry:</b>& Summon a\nrandom minion with Cost\nequal to your hand size.",
+    "text": "[x]<b>Battlecry:</b> Summon a\nrandom minion with Cost\nequal to your hand size.",
     "type": "MINION"
   },
   {
@@ -25725,7 +25714,7 @@
     "name": "Netherwalker",
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a Demon.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a Demon.",
     "type": "MINION"
   },
   {
@@ -25798,7 +25787,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "After your hero attacks,& gain +1 Attack.",
+    "text": "After your hero attacks, gain +1 Attack.",
     "type": "MINION"
   },
   {
@@ -25844,7 +25833,7 @@
     "name": "Raging Felscreamer",
     "rarity": "RARE",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& The next Demon you play costs (2) less.",
+    "text": "<b>Battlecry:</b> The next Demon you play costs (2) less.",
     "type": "MINION"
   },
   {
@@ -25888,7 +25877,7 @@
     "rarity": "RARE",
     "set": "CORE_HIDDEN",
     "spellSchool": "SHADOW",
-    "text": "Draw a card for each friendly minion that died this turn.@ <i>(@)</i>",
+    "text": "Draw a card for each friendly minion that died this turn. <i>(0)</i>",
     "type": "SPELL"
   },
   {
@@ -25949,7 +25938,7 @@
     "name": "Crimson Sigil Runner",
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Outcast:</b>& Draw a card.",
+    "text": "<b>Outcast:</b> Draw a card.",
     "type": "MINION"
   },
   {
@@ -25994,7 +25983,7 @@
     ],
     "rarity": "RARE",
     "set": "CORE",
-    "text": "At the end of your turn,& deal 6 damage randomly split among all enemies.",
+    "text": "At the end of your turn, deal 6 damage randomly split among all enemies.",
     "type": "MINION"
   },
   {
@@ -26021,7 +26010,7 @@
     ],
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "[x]<b>Taunt</b>\nAfter this is attacked,&\n deal 1 damage to\nall enemies.",
+    "text": "[x]<b>Taunt</b>\nAfter this is attacked,\n deal 1 damage to\nall enemies.",
     "type": "MINION"
   },
   {
@@ -26201,7 +26190,7 @@
       "IMMUNE"
     ],
     "set": "CORE",
-    "text": "Your hero is <b>Immune</b>. <b>Battlecry:</b>& Your next Demon this turn costs (0).",
+    "text": "Your hero is <b>Immune</b>. <b>Battlecry:</b> Your next Demon this turn costs (0).",
     "type": "MINION"
   },
   {
@@ -26247,7 +26236,7 @@
     "name": "Rehgar Earthfury",
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "After this or an adjacent minion attacks,& get a Lightning Bolt.",
+    "text": "After this or an adjacent minion attacks, get a Lightning Bolt.",
     "type": "MINION"
   },
   {
@@ -26539,7 +26528,7 @@
     "name": "Grimestreet Outfitter",
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Give all minions in your hand +1/+1.",
+    "text": "<b>Battlecry:</b> Give all minions in your hand +1/+1.",
     "type": "MINION"
   },
   {
@@ -26563,7 +26552,7 @@
     "name": "Shaku, the Collector",
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "[x]<b>Stealth</b>\nWhenever this attacks,&\n add a card from another\nclass to your hand.",
+    "text": "[x]<b>Stealth</b>\nWhenever this attacks,\n add a card from another\nclass to your hand.",
     "type": "MINION"
   },
   {
@@ -26585,7 +26574,7 @@
     "name": "Dirty Rat",
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b>& Your opponent\nsummons a random minion\nfrom their hand.",
+    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b> Your opponent\nsummons a random minion\nfrom their hand.",
     "type": "MINION"
   },
   {
@@ -28178,7 +28167,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry and Deathrattle:</b>& Each player draws a card.",
+    "text": "<b>Battlecry and Deathrattle:</b> Each player draws a card.",
     "type": "MINION"
   },
   {
@@ -28467,7 +28456,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Add a random Pirate to your hand.",
+    "text": "<b>Battlecry:</b> Add a random Pirate to your hand.",
     "type": "MINION"
   },
   {
@@ -28702,7 +28691,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "After you use your Hero Power,& deal 5 damage to a random enemy.",
+    "text": "After you use your Hero Power, deal 5 damage to a random enemy.",
     "type": "MINION"
   },
   {
@@ -28781,7 +28770,7 @@
     "name": "Babbling Bookcase",
     "rarity": "RARE",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Add 2 random Mage spells to your hand.",
+    "text": "<b>Battlecry:</b> Add 2 random Mage spells to your hand.",
     "type": "MINION"
   },
   {
@@ -28832,7 +28821,7 @@
       "unholy": 2
     },
     "set": "CORE",
-    "text": "You gain twice as many\n<b>Corpses</b> as normal.\n<b>Battlecry:</b>& Draw a card that spends <b>Corpses</b>.",
+    "text": "You gain twice as many\n<b>Corpses</b> as normal.\n<b>Battlecry:</b> Draw a card that spends <b>Corpses</b>.",
     "type": "MINION"
   },
   {
@@ -29037,7 +29026,7 @@
     "name": "Acolyte of Pain",
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "Whenever this minion takes damage,& draw a card.",
+    "text": "Whenever this minion takes damage, draw a card.",
     "type": "MINION"
   },
   {
@@ -29641,7 +29630,7 @@
     "name": "Cairne Bloodhoof",
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Summon a\n5/5 Baine Bloodhoof.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Summon a\n5/5 Baine Bloodhoof.",
     "type": "MINION"
   },
   {
@@ -29741,7 +29730,7 @@
     "name": "Defias Ringleader",
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Combo:</b>& Summon a 2/1 Defias Bandit.",
+    "text": "<b>Combo:</b> Summon a 2/1 Defias Bandit.",
     "type": "MINION"
   },
   {
@@ -30613,7 +30602,7 @@
     ],
     "rarity": "RARE",
     "set": "CORE",
-    "text": "<b>Charge</b>. <b>Battlecry:</b>& Discard two random cards.",
+    "text": "<b>Charge</b>. <b>Battlecry:</b> Discard two random cards.",
     "type": "MINION"
   },
   {
@@ -30672,7 +30661,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Deal 3 damage to your hero.",
+    "text": "<b>Battlecry:</b> Deal 3 damage to your hero.",
     "type": "MINION"
   },
   {
@@ -30695,7 +30684,7 @@
     "name": "Lord Jaraxxus",
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Equip a 3/8 Blood Fury.~GAMEPLAY ASPROXY CORE EX1 323",
+    "text": "<b>Battlecry:</b> Equip a 3/8 Blood Fury.",
     "type": "HERO"
   },
   {
@@ -30792,7 +30781,7 @@
     "name": "Tirion Fordring",
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "<b>Divine Shield</b>, <b>Taunt</b> <b>Deathrattle:</b>& Equip a 5/3 Ashbringer.",
+    "text": "<b>Divine Shield</b>, <b>Taunt</b> <b>Deathrattle:</b> Equip a 5/3 Ashbringer.",
     "type": "MINION"
   },
   {
@@ -31174,7 +31163,7 @@
     "name": "Archmage Antonidas",
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "Whenever you cast a spell,& add a 'Fireball' spell to your hand.",
+    "text": "Whenever you cast a spell, add a 'Fireball' spell to your hand.",
     "type": "MINION"
   },
   {
@@ -32604,7 +32593,7 @@
       "TAUNT"
     ],
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Give a random friendly minion <b>Divine Shield</b> and <b>Taunt</b>.",
+    "text": "<b>Battlecry:</b> Give a random friendly minion <b>Divine Shield</b> and <b>Taunt</b>.",
     "type": "WEAPON"
   },
   {
@@ -32771,7 +32760,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "<b>Deathrattle:</b>& Summon a random <b>Legendary</b> minion.",
+    "text": "<b>Deathrattle:</b> Summon a random <b>Legendary</b> minion.",
     "type": "MINION"
   },
   {
@@ -33978,7 +33967,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "[x]At the end of your turn,&\ngive another random\nfriendly minion +1/+1.",
+    "text": "[x]At the end of your turn,\ngive another random\nfriendly minion +1/+1.",
     "type": "MINION"
   },
   {
@@ -34042,7 +34031,7 @@
     "name": "Obsidian Statue",
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "[x]<b><b>Taunt</b>, Lifesteal</b>\n<b>Deathrattle:</b>& Destroy a\n random enemy minion.",
+    "text": "[x]<b><b>Taunt</b>, Lifesteal</b>\n<b>Deathrattle:</b> Destroy a\n random enemy minion.",
     "type": "MINION"
   },
   {
@@ -34454,7 +34443,7 @@
     ],
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Remove\nthe top card of your opponent's deck.",
+    "text": "<b>Battlecry:</b> Remove\nthe top card of your opponent's deck.",
     "type": "MINION"
   },
   {
@@ -35881,7 +35870,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "<b>Taunt</b>\n<b>Battlecry:</b>& Draw a Beast, Dragon, and Murloc.",
+    "text": "<b>Taunt</b>\n<b>Battlecry:</b> Draw a Beast, Dragon, and Murloc.",
     "type": "MINION"
   },
   {
@@ -35973,7 +35962,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Add a random card from another class to your hand.",
+    "text": "<b>Battlecry:</b> Add a random card from another class to your hand.",
     "type": "MINION"
   },
   {
@@ -36142,7 +36131,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b> If you control another Mech,& <b>Discover</b> a Mech.",
+    "text": "<b>Battlecry:</b> If you control another Mech, <b>Discover</b> a Mech.",
     "type": "MINION"
   },
   {
@@ -36310,7 +36299,7 @@
     "rarity": "COMMON",
     "set": "CORE",
     "techLevel": 1,
-    "text": "<b>Taunt</b>\n<b>Battlecry:</b>& Deal 2 damage to your hero.",
+    "text": "<b>Taunt</b>\n<b>Battlecry:</b> Deal 2 damage to your hero.",
     "type": "MINION"
   },
   {
@@ -36378,7 +36367,6 @@
     "artist": "Jim Nelson",
     "cardClass": "DRUID",
     "collectible": true,
-    "collectionText": "<i>(Gain 3 Armor to upgrade.)</i>",
     "cost": 1,
     "dbfId": 111352,
     "flavor": "In ancient woods, elves fought the curse\nThe demon’s shadow to disperse\nBut hatred raged and frail souls turned\nNow horned and hooved their forests burned.",
@@ -36389,7 +36377,7 @@
     "rarity": "RARE",
     "set": "CORE_HIDDEN",
     "spellSchool": "NATURE",
-    "text": "Deal $2 damage to a minion.",
+    "text": "Deal $2 damage to a minion. <i>(Gain 3 Armor to upgrade.)</i>",
     "type": "SPELL"
   },
   {
@@ -36660,7 +36648,7 @@
     ],
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "[x]<b>Taunt</b>\n <b>Deathrattle:</b>& Summon three\n1/3 Demons with <b>Taunt</b>.",
+    "text": "[x]<b>Taunt</b>\n <b>Deathrattle:</b> Summon three\n1/3 Demons with <b>Taunt</b>.",
     "type": "MINION"
   },
   {
@@ -36706,14 +36694,13 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Deathrattle:</b>& Gain 3 Armor.",
+    "text": "<b>Deathrattle:</b> Gain 3 Armor.",
     "type": "MINION"
   },
   {
     "artist": "Tyler West Studio",
     "cardClass": "PRIEST",
     "collectible": true,
-    "collectionText": "<i>(Cast 4 spells to upgrade.)</i>",
     "cost": 7,
     "dbfId": 111371,
     "flavor": "A diamond, white, this stone the eighth\nA precious jewel for those of faith\nA whispered prayer restores the lost\nBut none among them know the cost.",
@@ -36724,7 +36711,7 @@
     "rarity": "RARE",
     "set": "CORE_HIDDEN",
     "spellSchool": "HOLY",
-    "text": "Resurrect 2 different friendly minions.",
+    "text": "Resurrect 2 different friendly minions. <i>(Cast 4 spells to upgrade.)</i>",
     "type": "SPELL"
   },
   {
@@ -37648,7 +37635,7 @@
     ],
     "rarity": "RARE",
     "set": "CORE",
-    "text": "After you cast a spell,& deal 1 damage to ALL minions.",
+    "text": "After you cast a spell, deal 1 damage to ALL minions.",
     "type": "MINION"
   },
   {
@@ -37669,7 +37656,7 @@
     "name": "Doomsayer",
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "At the start of your turn,& destroy ALL minions.",
+    "text": "At the start of your turn, destroy ALL minions.",
     "type": "MINION"
   },
   {
@@ -37809,7 +37796,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "After your hero attacks,& gain 4 Armor and\ndraw a card.",
+    "text": "After your hero attacks, gain 4 Armor and\ndraw a card.",
     "type": "MINION"
   },
   {
@@ -37853,7 +37840,7 @@
     "name": "Hammer of Twilight",
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "<b>Deathrattle:</b>& Summon a 4/2 Elemental.",
+    "text": "<b>Deathrattle:</b> Summon a 4/2 Elemental.",
     "type": "WEAPON"
   },
   {
@@ -38118,7 +38105,7 @@
     ],
     "rarity": "RARE",
     "set": "CORE_HIDDEN",
-    "text": "<b>Deathrattle:</b>& Get a\nrandom card <i>(from your\nopponent's class)</i>.",
+    "text": "<b>Deathrattle:</b> Get a\nrandom card <i>(from your\nopponent's class)</i>.",
     "type": "MINION"
   },
   {
@@ -38169,7 +38156,7 @@
     ],
     "rarity": "RARE",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a\nHoly spell.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a\nHoly spell.",
     "type": "MINION"
   },
   {
@@ -38882,7 +38869,7 @@
     "name": "Maze Guide",
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry</b>:& Summon a random 2-Cost minion.",
+    "text": "<b>Battlecry</b>: Summon a random 2-Cost minion.",
     "type": "MINION"
   },
   {
@@ -39235,7 +39222,7 @@
     "name": "Huntsman Altimor",
     "rarity": "LEGENDARY",
     "set": "CORE_HIDDEN",
-    "text": "[x]<b>Battlecry:</b> Summon a\nGargon Companion.\n<b>Infuse ({0}):</b> Summon another.\n <b>Infuse ({1}):</b> And another!",
+    "text": "[x]<b>Battlecry:</b> Summon a\nGargon Companion.\n<b>Infuse (4):</b> Summon another.\n <b>Infuse (8):</b> And another!",
     "type": "MINION"
   },
   {
@@ -39716,6 +39703,7 @@
     "attack": 6,
     "cardClass": "MAGE",
     "collectible": true,
+    "collectionText": "[x]<b>Battlecry:</b> Resurrect your \nVolatile Skeletons. Any that \ncan't fit on the battlefield \ninstantly explode! ",
     "cost": 8,
     "countAsCopyOfDbfId": 78394,
     "dbfId": 118119,
@@ -39733,7 +39721,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "CORE_HIDDEN",
-    "text": "[x]<b>Battlecry:</b> Resurrect your \nVolatile Skeletons. Any that \ncan't fit on the battlefield \ninstantly explode! 0",
+    "text": "[x]<b>Battlecry:</b> Resurrect your \nVolatile Skeletons. Any that \ncan't fit on the battlefield \ninstantly explode! <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -41104,7 +41092,7 @@
       "unholy": 0
     },
     "set": "CORE",
-    "text": "<b>Battlecry:</b> Spend a\n<b>Corpse</b> to& <b>Discover</b> a\nBlood Rune card.~GAMEPLAY ASPROXY CORE RLK 066",
+    "text": "<b>Battlecry:</b> Spend a\n<b>Corpse</b> to <b>Discover</b> a\nBlood Rune card.",
     "type": "MINION"
   },
   {
@@ -41135,7 +41123,7 @@
       "unholy": 0
     },
     "set": "CORE",
-    "text": "[x]After you cast a spell,&\ndeal 1 damage to two\nrandom enemies.",
+    "text": "[x]After you cast a spell,\ndeal 1 damage to two\nrandom enemies.",
     "type": "MINION"
   },
   {
@@ -41413,7 +41401,7 @@
     ],
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "[x]<b>Rush</b>\n<b>Battlecry and Deathrattle:</b>&\nGain 6 Armor.",
+    "text": "[x]<b>Rush</b>\n<b>Battlecry and Deathrattle:</b>\nGain 6 Armor.",
     "type": "MINION"
   },
   {
@@ -41576,7 +41564,7 @@
     "name": "Crystalsmith Cultist",
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b> If you're\nholding a Shadow spell,& gain +1/+1.",
+    "text": "<b>Battlecry:</b> If you're\nholding a Shadow spell, gain +1/+1.",
     "type": "MINION"
   },
   {
@@ -41769,7 +41757,7 @@
     "name": "Cult Neophyte",
     "rarity": "RARE",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Your opponent's spells cost (1) more next turn.",
+    "text": "<b>Battlecry:</b> Your opponent's spells cost (1) more next turn.",
     "type": "MINION"
   },
   {
@@ -41920,7 +41908,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "[x]<b>Tradeable</b>\n<b>Battlecry:</b>& Destroy your\nopponent's weapon.",
+    "text": "[x]<b>Tradeable</b>\n<b>Battlecry:</b> Destroy your\nopponent's weapon.",
     "type": "MINION"
   },
   {
@@ -42555,7 +42543,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "<b>Rush</b>. <b>Battlecry:</b>& Fill your hand with 1/1 Lynxes\nthat have <b>Rush</b>.",
+    "text": "<b>Rush</b>. <b>Battlecry:</b> Fill your hand with 1/1 Lynxes\nthat have <b>Rush</b>.",
     "type": "MINION"
   },
   {
@@ -42706,7 +42694,7 @@
       "RUSH"
     ],
     "set": "CORE",
-    "text": "Whenever you draw a card,& summon a 1/1 Demon with <b>Rush</b>.",
+    "text": "Whenever you draw a card, summon a 1/1 Demon with <b>Rush</b>.",
     "type": "MINION"
   },
   {
@@ -42734,7 +42722,7 @@
     ],
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "[x]<b>Lifesteal</b>\nAt the end of your turn,&\n force all enemy minions\nto attack this.",
+    "text": "[x]<b>Lifesteal</b>\nAt the end of your turn,\n force all enemy minions\nto attack this.",
     "type": "MINION"
   },
   {
@@ -42756,7 +42744,7 @@
     "name": "Crystal Merchant",
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "If you have any unspent Mana at the end of your turn,& draw a card.",
+    "text": "If you have any unspent Mana at the end of your turn, draw a card.",
     "type": "MINION"
   },
   {
@@ -43433,7 +43421,7 @@
     ],
     "rarity": "EPIC",
     "set": "CORE",
-    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b>& Deal 2 damage\nto all other minions.",
+    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b> Deal 2 damage\nto all other minions.",
     "type": "MINION"
   },
   {
@@ -43458,7 +43446,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& Add a random Beast to your hand.",
+    "text": "<b>Battlecry:</b> Add a random Beast to your hand.",
     "type": "MINION"
   },
   {
@@ -43657,7 +43645,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "[x]<b>Rush</b>\n<b>Deathrattle:</b>& Deal 1 damage\nto all enemy minions.",
+    "text": "[x]<b>Rush</b>\n<b>Deathrattle:</b> Deal 1 damage\nto all enemy minions.",
     "type": "MINION"
   },
   {
@@ -43710,7 +43698,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a\n1-Cost card.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a\n1-Cost card.",
     "type": "MINION"
   },
   {
@@ -43866,7 +43854,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Taunt</b>. <b>Battlecry:</b>& Give <b>Taunt</b> minions in your hand +2/+2.",
+    "text": "<b>Taunt</b>. <b>Battlecry:</b> Give <b>Taunt</b> minions in your hand +2/+2.",
     "type": "MINION"
   },
   {
@@ -43941,7 +43929,7 @@
     "rarity": "COMMON",
     "set": "CORE",
     "techLevel": 1,
-    "text": "[x]<b>Deathrattle:</b>& Give this\nminion's Attack to a random\nfriendly minion.",
+    "text": "[x]<b>Deathrattle:</b> Give this\nminion's Attack to a random\nfriendly minion.",
     "type": "MINION"
   },
   {
@@ -44013,7 +44001,7 @@
     ],
     "rarity": "RARE",
     "set": "CORE",
-    "text": "[x]At the end of your turn,&\ndeal 10 damage to a\nrandom enemy minion.",
+    "text": "[x]At the end of your turn,\ndeal 10 damage to a\nrandom enemy minion.",
     "type": "MINION"
   },
   {
@@ -46419,7 +46407,7 @@
     "name": "Taelan Fordring",
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "[x]<b><b>Taunt</b>, Divine Shield</b>\n<b>Deathrattle:</b>& Draw your\nhighest Cost minion.",
+    "text": "[x]<b><b>Taunt</b>, Divine Shield</b>\n<b>Deathrattle:</b> Draw your\nhighest Cost minion.",
     "type": "MINION"
   },
   {
@@ -46442,7 +46430,7 @@
     "name": "Overlord Runthak",
     "rarity": "LEGENDARY",
     "set": "CORE",
-    "text": "[x]<b>Rush</b>. Whenever this\nattacks,& give +1/+1 to all\nminions in your hand.",
+    "text": "[x]<b>Rush</b>. Whenever this\nattacks, give +1/+1 to all\nminions in your hand.",
     "type": "MINION"
   },
   {
@@ -50218,7 +50206,7 @@
     ],
     "rarity": "RARE",
     "set": "STORMWIND",
-    "text": "[x]<b>Battlecry:</b> Draw a card for\n each different spell school \n you've cast this game.@ <i>(@)</i>",
+    "text": "[x]<b>Battlecry:</b> Draw a card for\n each different spell school \n you've cast this game. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -51171,7 +51159,7 @@
     "name": "Longneck Egg",
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Deathrattle:</b>& Summon a 3/3 Beast. Give your minions +1/+1.",
+    "text": "<b>Deathrattle:</b> Summon a 3/3 Beast. Give your minions +1/+1.",
     "type": "MINION"
   },
   {
@@ -51220,7 +51208,7 @@
     ],
     "rarity": "RARE",
     "set": "THE_LOST_CITY",
-    "text": "[x]<b>Taunt</b>. At the end of your\nturn,& deal 5 damage to a\nrandom enemy minion.",
+    "text": "[x]<b>Taunt</b>. At the end of your\nturn, deal 5 damage to a\nrandom enemy minion.",
     "type": "MINION"
   },
   {
@@ -51284,7 +51272,7 @@
     ],
     "rarity": "RARE",
     "set": "THE_LOST_CITY",
-    "text": "<b>Kindred:</b>& Deal 6 damage to your opponent's left and right-most minions.",
+    "text": "<b>Kindred:</b> Deal 6 damage to your opponent's left and right-most minions.",
     "type": "MINION"
   },
   {
@@ -51394,7 +51382,7 @@
       "RUSH"
     ],
     "set": "THE_LOST_CITY",
-    "text": "<b>Kindred:</b>& Give your other minions <b>Rush</b>.",
+    "text": "<b>Kindred:</b> Give your other minions <b>Rush</b>.",
     "type": "MINION"
   },
   {
@@ -51653,7 +51641,7 @@
       "REBORN"
     ],
     "set": "THE_LOST_CITY",
-    "text": "<b>Rush</b>\nAfter a friendly minion dies,& spend 3 <b>Corpses</b> to gain <b>Reborn</b>.",
+    "text": "<b>Rush</b>\nAfter a friendly minion dies, spend 3 <b>Corpses</b> to gain <b>Reborn</b>.",
     "type": "MINION"
   },
   {
@@ -51722,7 +51710,7 @@
     ],
     "rarity": "RARE",
     "set": "THE_LOST_CITY",
-    "text": "<b>Taunt</b>, <b>Elusive</b>\n<b>Deathrattle:</b>& Give all minions in your hand\nand deck +3/+3.",
+    "text": "<b>Taunt</b>, <b>Elusive</b>\n<b>Deathrattle:</b> Give all minions in your hand\nand deck +3/+3.",
     "type": "MINION"
   },
   {
@@ -51890,7 +51878,7 @@
     ],
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Taunt</b>. <b>Deathrattle:</b>& Summon a random <b>Taunt</b> minion that costs (5) or more.",
+    "text": "<b>Taunt</b>. <b>Deathrattle:</b> Summon a random <b>Taunt</b> minion that costs (5) or more.",
     "type": "MINION"
   },
   {
@@ -51947,7 +51935,7 @@
     "name": "Raptor-Nest Nurse",
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "[x]<b>Battlecry:</b> Get a random\n1-Cost minion.\n<b><b>Deathrattle:</b></b>& Get a random\n1-Cost spell.",
+    "text": "[x]<b>Battlecry:</b> Get a random\n1-Cost minion.\n<b><b>Deathrattle:</b></b> Get a random\n1-Cost spell.",
     "type": "MINION"
   },
   {
@@ -52321,7 +52309,7 @@
     ],
     "rarity": "COMMON",
     "set": "DARKMOON_FAIRE",
-    "text": "<b>Battlecry and Deathrattle:</b>& Each player draws a card.",
+    "text": "<b>Battlecry and Deathrattle:</b> Each player draws a card.",
     "type": "MINION"
   },
   {
@@ -54943,7 +54931,7 @@
     ],
     "rarity": "COMMON",
     "set": "DRAGONS",
-    "text": "<b>Battlecry:</b>& Add a random Pirate to your hand.",
+    "text": "<b>Battlecry:</b> Add a random Pirate to your hand.",
     "type": "MINION"
   },
   {
@@ -56893,7 +56881,7 @@
     ],
     "rarity": "COMMON",
     "set": "DRAGONS",
-    "text": "<b>Poisonous</b>\n<b>Battlecry:</b>& <b>Discover</b> a Dragon.",
+    "text": "<b>Poisonous</b>\n<b>Battlecry:</b> <b>Discover</b> a Dragon.",
     "type": "MINION"
   },
   {
@@ -56934,7 +56922,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "DRAGONS",
-    "text": "After you use your Hero Power,& deal 5 damage to a random enemy.",
+    "text": "After you use your Hero Power, deal 5 damage to a random enemy.",
     "type": "MINION"
   },
   {
@@ -57878,7 +57866,7 @@
     ],
     "rarity": "EPIC",
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b> If this costs (3)\nor less,& attack two random enemy minions.",
+    "text": "<b>Battlecry:</b> If this costs (3)\nor less, attack two random enemy minions.",
     "type": "MINION"
   },
   {
@@ -57902,7 +57890,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "EMERALD_DREAM",
-    "text": "At the end of your turn,& play the top 3 cards from your deck.",
+    "text": "At the end of your turn, play the top 3 cards from your deck.",
     "type": "MINION"
   },
   {
@@ -57945,7 +57933,7 @@
     ],
     "rarity": "EPIC",
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a <b>Legendary</b> minion\nwith a <b>Dark Gift</b>.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a <b>Legendary</b> minion\nwith a <b>Dark Gift</b>.",
     "type": "MINION"
   },
   {
@@ -58080,7 +58068,7 @@
     ],
     "rarity": "EPIC",
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b>& Give +4/+4 to the top 3 minions in your deck.",
+    "text": "<b>Battlecry:</b> Give +4/+4 to the top 3 minions in your deck.",
     "type": "MINION"
   },
   {
@@ -58217,7 +58205,7 @@
     "name": "Ursine Maul",
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "After your hero attacks,& draw a card.",
+    "text": "After your hero attacks, draw a card.",
     "type": "WEAPON"
   },
   {
@@ -58762,7 +58750,7 @@
     "name": "Brood Keeper",
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b> If you're holding a\nDragon,& equip a 2/2 Sword.",
+    "text": "<b>Battlecry:</b> If you're holding a\nDragon, equip a 2/2 Sword.",
     "type": "MINION"
   },
   {
@@ -58843,7 +58831,7 @@
     ],
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Elusive</b>\nAt the end of your turn,&\nget a random Dragon.~GAMEPLAY ASPROXY EDR 462",
+    "text": "[x]<b>Elusive</b>\nAt the end of your turn,\nget a random Dragon.",
     "type": "MINION"
   },
   {
@@ -58882,7 +58870,7 @@
     "name": "Tyrande",
     "rarity": "LEGENDARY",
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b>& The next 3 spells you play cast twice.",
+    "text": "<b>Battlecry:</b> The next 3 spells you play cast twice.",
     "type": "MINION"
   },
   {
@@ -58964,7 +58952,7 @@
     "name": "Barkshield Sentinel",
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Taunt</b>\nAfter you use your Hero\nPower,& gain +2 Health.",
+    "text": "[x]<b>Taunt</b>\nAfter you use your Hero\nPower, gain +2 Health.",
     "type": "MINION"
   },
   {
@@ -58990,7 +58978,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Taunt</b>, <b>Elusive</b>\nAfter this takes damage,&\ngain 1 Armor and give\nthis minion +1 Attack.",
+    "text": "[x]<b>Taunt</b>, <b>Elusive</b>\nAfter this takes damage,\ngain 1 Armor and give\nthis minion +1 Attack.",
     "type": "MINION"
   },
   {
@@ -59159,7 +59147,7 @@
     "name": "Rotheart Dryad",
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "<b>Deathrattle:</b>& Draw a minion that costs (7) or more.",
+    "text": "<b>Deathrattle:</b> Draw a minion that costs (7) or more.",
     "type": "MINION"
   },
   {
@@ -59314,7 +59302,7 @@
       "RUSH"
     ],
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b>& Summon three 1/1 Ducklings with <b>Rush</b>.",
+    "text": "<b>Battlecry:</b> Summon three 1/1 Ducklings with <b>Rush</b>.",
     "type": "MINION"
   },
   {
@@ -59674,7 +59662,7 @@
     "name": "Daydreaming Pixie",
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "At the end of your turn,&\nget a random Nature spell.",
+    "text": "At the end of your turn,\nget a random Nature spell.",
     "type": "MINION"
   },
   {
@@ -59711,7 +59699,7 @@
     ],
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "[x]Whenever you play another\nminion you've already\nplayed,& draw a card.",
+    "text": "[x]Whenever you play another\nminion you've already\nplayed, draw a card.",
     "type": "MINION"
   },
   {
@@ -59839,7 +59827,7 @@
     ],
     "rarity": "EPIC",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Battlecry:</b>& Summon a copy\nof this. One secretly dies\nwhen it takes damage.",
+    "text": "[x]<b>Battlecry:</b> Summon a copy\nof this. One secretly dies\nwhen it takes damage.",
     "type": "MINION"
   },
   {
@@ -60065,7 +60053,7 @@
     ],
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "At the end of your turn,& give your other minions +1 Attack.",
+    "text": "At the end of your turn, give your other minions +1 Attack.",
     "type": "MINION"
   },
   {
@@ -60191,7 +60179,7 @@
     "name": "Dreadsoul Corrupter",
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Battlecry and Deathrattle:</b>&\nSummon a random\n<b>Dormant</b> Dreadseed.",
+    "text": "[x]<b>Battlecry and Deathrattle:</b>\nSummon a random\n<b>Dormant</b> Dreadseed.",
     "type": "MINION"
   },
   {
@@ -60311,7 +60299,7 @@
     "name": "Dreambound Disciple",
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry and Deathrattle:</b>& Your next Hero Power costs (0).",
+    "text": "<b>Battlecry and Deathrattle:</b> Your next Hero Power costs (0).",
     "type": "MINION"
   },
   {
@@ -60393,7 +60381,7 @@
     "name": "Broll Bearmantle",
     "rarity": "LEGENDARY",
     "set": "EMERALD_DREAM",
-    "text": "After you cast a spell,& summon a random\nAnimal Companion.",
+    "text": "After you cast a spell, summon a random\nAnimal Companion.",
     "type": "MINION"
   },
   {
@@ -60462,7 +60450,7 @@
     "name": "Tranquil Treant",
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "<b>Deathrattle:</b>& Both\nplayers gain an empty Mana Crystal.",
+    "text": "<b>Deathrattle:</b> Both\nplayers gain an empty Mana Crystal.",
     "type": "MINION"
   },
   {
@@ -60631,7 +60619,7 @@
     ],
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "<b>Deathrattle:</b>& Reduce the\nCost of the right-most card in your hand by (2).",
+    "text": "<b>Deathrattle:</b> Reduce the\nCost of the right-most card in your hand by (2).",
     "type": "MINION"
   },
   {
@@ -60757,7 +60745,7 @@
       "DIVINE_SHIELD"
     ],
     "set": "EMERALD_DREAM",
-    "text": "[x]At the end of your turn,&\ngive your hero <b>Divine Shield</b>.",
+    "text": "[x]At the end of your turn,\ngive your hero <b>Divine Shield</b>.",
     "type": "MINION"
   },
   {
@@ -60820,7 +60808,7 @@
     "name": "Critter Caretaker",
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "At the end of your turn,& restore #3 Health to both heroes.",
+    "text": "At the end of your turn, restore #3 Health to both heroes.",
     "type": "MINION"
   },
   {
@@ -61003,7 +60991,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "[x]Costs (1) less for each\nminion that died this turn.\n <b>Battlecry:</b>& Draw 2 cards.",
+    "text": "[x]Costs (1) less for each\nminion that died this turn.\n <b>Battlecry:</b> Draw 2 cards.",
     "type": "MINION"
   },
   {
@@ -61096,7 +61084,7 @@
     ],
     "rarity": "RARE",
     "set": "TIME_TRAVEL",
-    "text": "After you use your Hero Power,& refresh\n2 Mana Crystals.",
+    "text": "After you use your Hero Power, refresh\n2 Mana Crystals.",
     "type": "MINION"
   },
   {
@@ -61113,7 +61101,7 @@
     "rarity": "RARE",
     "set": "TIME_TRAVEL",
     "spellSchool": "NATURE",
-    "text": "Summon two 2/2 Treants. They gain +1/+1 for each friendly Treant that died this game.@ <i>(@)</i>",
+    "text": "Summon two 2/2 Treants. They gain +1/+1 for each friendly Treant that died this game. <i>(0)</i>",
     "type": "SPELL"
   },
   {
@@ -61208,7 +61196,7 @@
     ],
     "rarity": "RARE",
     "set": "TIME_TRAVEL",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a\n1-Cost minion with a <b>Dark Gift</b>.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a\n1-Cost minion with a <b>Dark Gift</b>.",
     "type": "MINION"
   },
   {
@@ -61250,7 +61238,7 @@
     ],
     "rarity": "RARE",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Kindred and Deathrattle:</b>&\nGet a random <b>Deathrattle</b>\n minion. It costs (2) less.",
+    "text": "[x]<b>Kindred and Deathrattle:</b>\nGet a random <b>Deathrattle</b>\n minion. It costs (2) less.",
     "type": "MINION"
   },
   {
@@ -61345,7 +61333,7 @@
     "name": "Endtime Survivor",
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Taunt</b>. <b>Battlecry:</b> If your hero took damage this turn,& gain +3/+3.",
+    "text": "<b>Taunt</b>. <b>Battlecry:</b> If your hero took damage this turn, gain +3/+3.",
     "type": "MINION"
   },
   {
@@ -61388,7 +61376,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Battlecry:</b>& Give all minions and weapons in your hand +2 Attack.",
+    "text": "<b>Battlecry:</b> Give all minions and weapons in your hand +2 Attack.",
     "type": "MINION"
   },
   {
@@ -61506,7 +61494,7 @@
     ],
     "rarity": "RARE",
     "set": "TIME_TRAVEL",
-    "text": "After you cast a spell on a minion,& draw a card.",
+    "text": "After you cast a spell on a minion, draw a card.",
     "type": "MINION"
   },
   {
@@ -61908,7 +61896,6 @@
     "attack": 2,
     "cardClass": "WARLOCK",
     "collectible": true,
-    "collectionText": "[x]<b>Battlecry:</b> Take {0} Fatigue\ndamage. Gain that much\nAttack and Health.",
     "cost": 2,
     "dbfId": 90439,
     "flavor": "He used to be an epic sax guy, but now he's just a common.",
@@ -61931,7 +61918,6 @@
     "artist": "Konstantin Turovec",
     "cardClass": "WARLOCK",
     "collectible": true,
-    "collectionText": "[x]Take {0} Fatigue damage.\nDeal that much damage\nto all enemies.",
     "cost": 2,
     "dbfId": 90440,
     "flavor": "The more you flail your arms, the better the orchestra plays! Yup, that's definitely how it works.",
@@ -61948,7 +61934,6 @@
     "attack": 3,
     "cardClass": "WARLOCK",
     "collectible": true,
-    "collectionText": "[x]<b>Battlecry:</b> Take {0} Fatigue\ndamage. Summon that\nmany 3/3 Imps.",
     "cost": 4,
     "dbfId": 90461,
     "flavor": "\"The Twisting Nether is singing to me… WHAT IS THAT MELODY!?\"",
@@ -62026,7 +62011,7 @@
     "name": "Rhyme Spinner",
     "rarity": "RARE",
     "set": "BATTLE_OF_THE_BANDS",
-    "text": "[x]<b>Rush</b>\n<b>Combo:</b> Gain +1/+1 for each\nother <b>Combo</b> card you've\n played this game.@ <i>(@)</i>",
+    "text": "[x]<b>Rush</b>\n<b>Combo:</b> Gain +1/+1 for each\nother <b>Combo</b> card you've\n played this game. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -62838,7 +62823,7 @@
       "unholy": 1
     },
     "set": "BATTLE_OF_THE_BANDS",
-    "text": "[x]<b>Lifesteal</b>. Deal ${0} damage.\nSummon {1} {2}/{3} Souls.\n<i>(Randomly improved by\n<b>Corpses</b> you've spent)</i>",
+    "text": "[x]<b>Lifesteal</b>. Deal $6 damage.\nSummon 3 2/2 Souls.\n<i>(Randomly improved by\n<b>Corpses</b> you've spent)</i>",
     "type": "SPELL"
   },
   {
@@ -63200,7 +63185,7 @@
     ],
     "rarity": "EPIC",
     "set": "BATTLE_OF_THE_BANDS",
-    "text": "[x]<b>Charge</b>\n<b>Battlecry:</b> Gain +1/+1 for\neach other Freebird you've\nplayed this game.@ <i>(@)</i>",
+    "text": "[x]<b>Charge</b>\n<b>Battlecry:</b> Gain +1/+1 for\neach other Freebird you've\nplayed this game. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -63748,7 +63733,7 @@
       "TAUNT"
     ],
     "set": "BATTLE_OF_THE_BANDS",
-    "text": "[x]<b>Battlecry:</b> Summon two\n{0}/{1} Quilboar with <b>Taunt</b>.\n <i>(Improved by your hero Attack \n  \\& Armor gained this turn!)</i>",
+    "text": "[x]<b>Battlecry:</b> Summon two\n1/1 Quilboar with <b>Taunt</b>.\n <i>(Improved by your hero Attack \n  & Armor gained this turn!)</i>",
     "type": "MINION"
   },
   {
@@ -63938,7 +63923,7 @@
     "name": "Power Slider",
     "rarity": "RARE",
     "set": "BATTLE_OF_THE_BANDS",
-    "text": "[x]<b>Rush</b>. <b>Battlecry:</b> Gain\n+1/+1 for each minion\nof a different type you've\nplayed this game.@ <i>(@)</i>",
+    "text": "[x]<b>Rush</b>. <b>Battlecry:</b> Gain\n+1/+1 for each minion\nof a different type you've\nplayed this game. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -63963,7 +63948,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "BATTLE_OF_THE_BANDS",
-    "text": "[x]<b>Battlecry:</b> Gain a random\n<b>Bonus Effect</b> for each minion\nof a different type you've\nplayed this game.@ <i>(@)</i>",
+    "text": "[x]<b>Battlecry:</b> Gain a random\n<b>Bonus Effect</b> for each minion\nof a different type you've\nplayed this game. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -63988,7 +63973,7 @@
     ],
     "rarity": "RARE",
     "set": "BATTLE_OF_THE_BANDS",
-    "text": "<b>Rush</b>\n<b>Battlecry:</b> Gain +1/+1\nfor each minion that died this turn.@ <i>(@)</i>",
+    "text": "<b>Rush</b>\n<b>Battlecry:</b> Gain +1/+1\nfor each minion that died this turn. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -64129,7 +64114,7 @@
     ],
     "rarity": "RARE",
     "set": "BATTLE_OF_THE_BANDS",
-    "text": "[x]After you play a {0}-Cost\ncard, draw a {1}-Cost card.\n<i>(Then increase!)</i>",
+    "text": "[x]After you play a 1-Cost\ncard, draw a 2-Cost card.\n<i>(Then increase!)</i>",
     "type": "MINION"
   },
   {
@@ -64956,7 +64941,7 @@
     "name": "Acolyte of Pain",
     "rarity": "COMMON",
     "set": "EXPERT1",
-    "text": "Whenever this minion takes damage,& draw a card.",
+    "text": "Whenever this minion takes damage, draw a card.",
     "type": "MINION"
   },
   {
@@ -66016,7 +66001,7 @@
     "name": "Cairne Bloodhoof",
     "rarity": "LEGENDARY",
     "set": "EXPERT1",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Summon a\n5/5 Baine Bloodhoof.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Summon a\n5/5 Baine Bloodhoof.",
     "type": "MINION"
   },
   {
@@ -66159,7 +66144,7 @@
     "name": "Defias Ringleader",
     "rarity": "COMMON",
     "set": "EXPERT1",
-    "text": "<b>Combo:</b>& Summon a 2/1 Defias Bandit.",
+    "text": "<b>Combo:</b> Summon a 2/1 Defias Bandit.",
     "type": "MINION"
   },
   {
@@ -67624,7 +67609,7 @@
     ],
     "rarity": "RARE",
     "set": "EXPERT1",
-    "text": "<b>Charge</b>. <b>Battlecry:</b>& Discard two random cards.",
+    "text": "<b>Charge</b>. <b>Battlecry:</b> Discard two random cards.",
     "type": "MINION"
   },
   {
@@ -67734,7 +67719,7 @@
     ],
     "rarity": "COMMON",
     "set": "EXPERT1",
-    "text": "<b>Battlecry:</b>& Deal 3 damage to your hero.",
+    "text": "<b>Battlecry:</b> Deal 3 damage to your hero.",
     "type": "MINION"
   },
   {
@@ -67770,7 +67755,7 @@
     "name": "Lord Jaraxxus",
     "rarity": "LEGENDARY",
     "set": "EXPERT1",
-    "text": "<b>Battlecry:</b>& Equip a 3/8 Blood Fury.~GAMEPLAY ASPROXY EX1 323",
+    "text": "<b>Battlecry:</b> Equip a 3/8 Blood Fury.",
     "type": "HERO"
   },
   {
@@ -68110,7 +68095,7 @@
     "name": "Tirion Fordring",
     "rarity": "LEGENDARY",
     "set": "EXPERT1",
-    "text": "<b>Divine Shield</b>, <b>Taunt</b> <b>Deathrattle:</b>& Equip a 5/3 Ashbringer.",
+    "text": "<b>Divine Shield</b>, <b>Taunt</b> <b>Deathrattle:</b> Equip a 5/3 Ashbringer.",
     "type": "MINION"
   },
   {
@@ -68834,7 +68819,7 @@
     "name": "Archmage Antonidas",
     "rarity": "LEGENDARY",
     "set": "EXPERT1",
-    "text": "Whenever you cast a spell,& add a 'Fireball' spell to your hand.",
+    "text": "Whenever you cast a spell, add a 'Fireball' spell to your hand.",
     "type": "MINION"
   },
   {
@@ -69815,7 +69800,7 @@
     ],
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Deal 9 damage\nto all enemy minions.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Deal 9 damage\nto all enemy minions.",
     "type": "MINION"
   },
   {
@@ -69861,7 +69846,7 @@
       "TAUNT"
     ],
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b> If you're holding\na minion with a <b>Dark Gift</b>,& summon two 4/4 Dragons with <b>Taunt</b>.",
+    "text": "<b>Battlecry:</b> If you're holding\na minion with a <b>Dark Gift</b>, summon two 4/4 Dragons with <b>Taunt</b>.",
     "type": "MINION"
   },
   {
@@ -69880,7 +69865,7 @@
     "rarity": "EPIC",
     "set": "EMERALD_DREAM",
     "spellSchool": "FEL",
-    "text": "[x]At the start of your next\nturn,& deal $6 damage\nrandomly split among\nall enemies.",
+    "text": "[x]At the start of your next\nturn, deal $6 damage\nrandomly split among\nall enemies.",
     "type": "SPELL"
   },
   {
@@ -69904,7 +69889,7 @@
     ],
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "[x]After you cast a Fel spell,&\ndestroy this and deal 2\ndamage to all enemies.",
+    "text": "[x]After you cast a Fel spell,\ndestroy this and deal 2\ndamage to all enemies.",
     "type": "MINION"
   },
   {
@@ -69937,7 +69922,7 @@
     "name": "Amirdrassil",
     "rarity": "LEGENDARY",
     "set": "EMERALD_DREAM",
-    "text": "[x]Summon a 1-Cost minion.\nGain 1 Armor. Draw 1 card.\nRefresh 1 Mana |4(Crystal, Crystals).\n<i>(Improves each use!)</i>",
+    "text": "[x]Summon a 1-Cost minion.\nGain 1 Armor. Draw 1 card.\nRefresh 1 Mana Crystal.\n<i>(Improves each use!)</i>",
     "type": "LOCATION"
   },
   {
@@ -70013,7 +69998,7 @@
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
     "spellSchool": "FIRE",
-    "text": "Draw {0} card.\n<i>(Upgrades each turn,\nbut discards after {1}!)</i>1Draw {0} cards.\n<i>(Discards this turn!)</i>",
+    "text": "Draw 1 card.\n<i>(Upgrades each turn,\nbut discards after 3!)</i>",
     "type": "SPELL"
   },
   {
@@ -70037,7 +70022,7 @@
     ],
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "[x]After you cast a Fire spell,&\nget a random Elemental and\nreduce its Cost by (3).",
+    "text": "[x]After you cast a Fire spell,\nget a random Elemental and\nreduce its Cost by (3).",
     "type": "MINION"
   },
   {
@@ -70053,7 +70038,7 @@
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
     "spellSchool": "FIRE",
-    "text": "Give a friendly minion +{0}/+{0}.\n<i>(Upgrades each turn,\nbut discards after {1}!)</i>1Give a friendly\nminion +{0}/+{0}.\n<i>(Discards this turn!)</i>",
+    "text": "Give a friendly minion +1/+1.\n<i>(Upgrades each turn,\nbut discards after 3!)</i>",
     "type": "SPELL"
   },
   {
@@ -70069,7 +70054,7 @@
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
     "spellSchool": "FIRE",
-    "text": "Deal ${0} damage to all enemy minions. <i>(Upgrades each turn,\nbut discards after {1}!)</i>1Deal ${0} damage to all enemy minions.\n<i>(Discards this turn!)</i>",
+    "text": "Deal $1 damage to all enemy minions. <i>(Upgrades each turn,\nbut discards after 3!)</i>",
     "type": "SPELL"
   },
   {
@@ -70224,7 +70209,7 @@
     ],
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a Demon with a <b>Dark Gift</b>. Get a copy of it.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a Demon with a <b>Dark Gift</b>. Get a copy of it.",
     "type": "MINION"
   },
   {
@@ -70249,7 +70234,7 @@
     ],
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a\n5-Cost card.& Gain 1 Mana\nCrystal next turn only.~GAMEPLAY ASPROXY FIR 927",
+    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a\n5-Cost card. Gain 1 Mana\nCrystal next turn only.",
     "type": "MINION"
   },
   {
@@ -70405,7 +70390,7 @@
     "name": "Scorchreaver",
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a Fel\nspell.& Reduce the Cost\nof Fel spells in your\nhand by (1).",
+    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a Fel\nspell. Reduce the Cost\nof Fel spells in your\nhand by (1).",
     "type": "MINION"
   },
   {
@@ -70431,7 +70416,7 @@
     ],
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Rush</b>. After this attacks a\nminion and survives,& deal this\nminion's Attack damage split\namong all enemies.",
+    "text": "[x]<b>Rush</b>. After this attacks a\nminion and survives, deal this\nminion's Attack damage split\namong all enemies.",
     "type": "MINION"
   },
   {
@@ -70467,7 +70452,7 @@
     "name": "Emberroot Destroyer",
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "[x]Whenever your hero takes\ndamage on your turn,&\ndeal 3 damage to a random\nenemy minion.",
+    "text": "[x]Whenever your hero takes\ndamage on your turn,\ndeal 3 damage to a random\nenemy minion.",
     "type": "MINION"
   },
   {
@@ -70492,7 +70477,7 @@
     ],
     "rarity": "RARE",
     "set": "EMERALD_DREAM",
-    "text": "[x]<b>Battlecry:</b> If you're holding\na minion with a <b>Dark Gift</b>,&\ngive your hero +3 Attack this\nturn and 6 Armor.",
+    "text": "[x]<b>Battlecry:</b> If you're holding\na minion with a <b>Dark Gift</b>,\ngive your hero +3 Attack this\nturn and 6 Armor.",
     "type": "MINION"
   },
   {
@@ -70567,7 +70552,7 @@
     ],
     "rarity": "COMMON",
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b>& Copy the lowest Cost Beast in your hand.",
+    "text": "<b>Battlecry:</b> Copy the lowest Cost Beast in your hand.",
     "type": "MINION"
   },
   {
@@ -70591,7 +70576,7 @@
       "LIFESTEAL"
     ],
     "set": "EMERALD_DREAM",
-    "text": "<b>Battlecry:</b> If you're holding a spell that costs (5) or more,& gain <b>Divine Shield</b> and <b>Lifesteal</b>.",
+    "text": "<b>Battlecry:</b> If you're holding a spell that costs (5) or more, gain <b>Divine Shield</b> and <b>Lifesteal</b>.",
     "type": "MINION"
   },
   {
@@ -71847,7 +71832,7 @@
     "rarity": "EPIC",
     "set": "SPACE",
     "spellSchool": "FEL",
-    "text": "<b>Tradeable</b>\nRestore all damage your hero has taken this turn.@\n<i>(@)</i>",
+    "text": "<b>Tradeable</b>\nRestore all damage your hero has taken this turn.\n<i>(0)</i>",
     "type": "SPELL"
   },
   {
@@ -78743,7 +78728,7 @@
       "TAUNT"
     ],
     "set": "GVG",
-    "text": "<b>Battlecry:</b>& Give a random friendly minion <b>Divine Shield</b> and <b>Taunt</b>.",
+    "text": "<b>Battlecry:</b> Give a random friendly minion <b>Divine Shield</b> and <b>Taunt</b>.",
     "type": "WEAPON"
   },
   {
@@ -79915,7 +79900,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "GVG",
-    "text": "<b>Deathrattle:</b>& Summon a random <b>Legendary</b> minion.",
+    "text": "<b>Deathrattle:</b> Summon a random <b>Legendary</b> minion.",
     "type": "MINION"
   },
   {
@@ -91687,7 +91672,7 @@
     ],
     "rarity": "COMMON",
     "set": "ICECROWN",
-    "text": "[x]At the end of your turn,&\ngive another random\nfriendly minion +1/+1.",
+    "text": "[x]At the end of your turn,\ngive another random\nfriendly minion +1/+1.",
     "type": "MINION"
   },
   {
@@ -91749,7 +91734,7 @@
     "name": "Obsidian Statue",
     "rarity": "EPIC",
     "set": "ICECROWN",
-    "text": "[x]<b><b>Taunt</b>, Lifesteal</b>\n<b>Deathrattle:</b>& Destroy a\n random enemy minion.",
+    "text": "[x]<b><b>Taunt</b>, Lifesteal</b>\n<b>Deathrattle:</b> Destroy a\n random enemy minion.",
     "type": "MINION"
   },
   {
@@ -92159,7 +92144,7 @@
     ],
     "rarity": "EPIC",
     "set": "ICECROWN",
-    "text": "<b>Battlecry:</b>& Remove\nthe top card of your opponent's deck.",
+    "text": "<b>Battlecry:</b> Remove\nthe top card of your opponent's deck.",
     "type": "MINION"
   },
   {
@@ -93487,7 +93472,7 @@
     ],
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Deal 2\n damage to all enemies.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Deal 2\n damage to all enemies.",
     "type": "MINION"
   },
   {
@@ -93627,7 +93612,7 @@
     "name": "Breakout Architect",
     "rarity": "RARE",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Battlecry:</b>& <b>Discover</b> a spell\nthat costs (5) or more. It\n casts twice when played.",
+    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a spell\nthat costs (5) or more. It\n casts twice when played.",
     "type": "MINION"
   },
   {
@@ -93966,7 +93951,7 @@
     "name": "Scarlet Bruiser",
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Deathrattle:</b> If your deck\nhas no Neutral cards,& get\na random Paladin card.\nIt costs (2) less.",
+    "text": "[x]<b>Deathrattle:</b> If your deck\nhas no Neutral cards, get\na random Paladin card.\nIt costs (2) less.",
     "type": "MINION"
   },
   {
@@ -94027,7 +94012,7 @@
     "name": "Ball and Chain",
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Deathrattle:</b>&\nGive your damaged minions +1/+2.",
+    "text": "<b>Deathrattle:</b>\nGive your damaged minions +1/+2.",
     "type": "WEAPON"
   },
   {
@@ -94065,7 +94050,7 @@
     ],
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Battlecry:</b> Reveal a spell in\nyour deck. If it costs (5) or\nmore,& deal 5 damage split\n   among enemy minions.",
+    "text": "[x]<b>Battlecry:</b> Reveal a spell in\nyour deck. If it costs (5) or\nmore, deal 5 damage split\n   among enemy minions.",
     "type": "MINION"
   },
   {
@@ -94085,7 +94070,7 @@
     "name": "Smuggled Shovel",
     "rarity": "RARE",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Deathrattle:</b>& Draw a spell that didn't start in your deck.",
+    "text": "<b>Deathrattle:</b> Draw a spell that didn't start in your deck.",
     "type": "WEAPON"
   },
   {
@@ -94388,7 +94373,7 @@
     ],
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Prepare</b>\n<b>Battlecry:</b>& Force all enemy\nminions to attack this.",
+    "text": "[x]<b>Prepare</b>\n<b>Battlecry:</b> Force all enemy\nminions to attack this.",
     "type": "MINION"
   },
   {
@@ -94425,7 +94410,7 @@
     ],
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "After this minion takes damage,& summon two 1/1 Frail Ghouls.",
+    "text": "After this minion takes damage, summon two 1/1 Frail Ghouls.",
     "type": "MINION"
   },
   {
@@ -94568,7 +94553,7 @@
       "unholy": 0
     },
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Battlecry:</b>& Get a\nsecond Hero Power\nthat costs <b>Corpses</b>.",
+    "text": "<b>Battlecry:</b> Get a\nsecond Hero Power\nthat costs <b>Corpses</b>.",
     "type": "MINION"
   },
   {
@@ -94635,7 +94620,7 @@
       "unholy": 2
     },
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "After your hero\nattacks,& summon a\n1/1 Frail Ghoul.",
+    "text": "After your hero\nattacks, summon a\n1/1 Frail Ghoul.",
     "type": "WEAPON"
   },
   {
@@ -94790,7 +94775,7 @@
     ],
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Prepare</b>\n<b>Battlecry:</b>& Give your other minions +1/+1.",
+    "text": "<b>Prepare</b>\n<b>Battlecry:</b> Give your other minions +1/+1.",
     "type": "MINION"
   },
   {
@@ -94909,7 +94894,7 @@
       "CHARGE"
     ],
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Battlecry:</b> Draw 2 cards.\nIf they're both minions,& gain <b>Charge</b>.",
+    "text": "<b>Battlecry:</b> Draw 2 cards.\nIf they're both minions, gain <b>Charge</b>.",
     "type": "MINION"
   },
   {
@@ -94943,7 +94928,7 @@
     "name": "Jade Guardians",
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]Get two random 8-Cost\nminions. They cost (1) less\nfor each card you played\nfor 2 Mana this game.@ <i>(@)</i>",
+    "text": "[x]Get two random 8-Cost\nminions. They cost (1) less\nfor each card you played\nfor 2 Mana this game. <i>(0)</i>",
     "type": "SPELL"
   },
   {
@@ -95142,7 +95127,7 @@
     ],
     "rarity": "RARE",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b>& Gain +1 Health\n  for each card in your hand. ",
+    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b> Gain +1 Health\n  for each card in your hand. ",
     "type": "MINION"
   },
   {
@@ -95245,7 +95230,7 @@
     "name": "Black Market Auctioneer",
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Prepare</b>\nWhenever you cast a spell,& draw a card.",
+    "text": "<b>Prepare</b>\nWhenever you cast a spell, draw a card.",
     "type": "MINION"
   },
   {
@@ -95285,7 +95270,7 @@
     "name": "Lotus Bookie",
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Deathrattle:</b>& Get a Coin.",
+    "text": "<b>Deathrattle:</b> Get a Coin.",
     "type": "MINION"
   },
   {
@@ -95327,7 +95312,7 @@
     "name": "Stardust Scythe",
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "After your hero attacks,& get a Void Soul.",
+    "text": "After your hero attacks, get a Void Soul.",
     "type": "WEAPON"
   },
   {
@@ -95366,7 +95351,7 @@
     ],
     "rarity": "RARE",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>Taunt</b>\n<b>Deathrattle:</b>& Get\na Void Soul.",
+    "text": "<b>Taunt</b>\n<b>Deathrattle:</b> Get\na Void Soul.",
     "type": "MINION"
   },
   {
@@ -95682,7 +95667,7 @@
     "name": "Spider Rider",
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "After your hero attacks,& draw a card.",
+    "text": "After your hero attacks, draw a card.",
     "type": "MINION"
   },
   {
@@ -95762,7 +95747,7 @@
     ],
     "rarity": "COMMON",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Deathrattle:</b>& Summon\na random 1-Cost\n <b>Deathrattle</b> minion.",
+    "text": "[x]<b>Deathrattle:</b> Summon\na random 1-Cost\n <b>Deathrattle</b> minion.",
     "type": "MINION"
   },
   {
@@ -95865,7 +95850,7 @@
       "REBORN"
     ],
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "At the end of each turn,& gain <b>Reborn</b>.",
+    "text": "At the end of each turn, gain <b>Reborn</b>.",
     "type": "MINION"
   },
   {
@@ -95991,7 +95976,7 @@
     "name": "Defias Wannabe",
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Prepare</b>\n<b><b>Combo</b>:</b> Gain +1/+1 for\neach other card played\nthis turn.@ <i>(@)</i>",
+    "text": "[x]<b>Prepare</b>\n<b><b>Combo</b>:</b> Gain +1/+1 for\neach other card played\nthis turn. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -96011,7 +95996,7 @@
     "name": "Soothsayer",
     "rarity": "RARE",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Prepare</b>, <b>Taunt</b>\n<b>Deathrattle:</b> Restore #6 Health\nto your hero.& Summon a\n random 6-Cost minion.",
+    "text": "[x]<b>Prepare</b>, <b>Taunt</b>\n<b>Deathrattle:</b> Restore #6 Health\nto your hero. Summon a\n random 6-Cost minion.",
     "type": "MINION"
   },
   {
@@ -96108,7 +96093,7 @@
     "name": "Captured Archmage",
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Deathrattle:</b> If you had 4 other\nCaptured Archmages die this\ngame, cast 'Fireball' at\n a random enemy.@ <i>(@/4)</i>",
+    "text": "[x]<b>Deathrattle:</b> If you had 4 other\nCaptured Archmages die this\ngame, cast 'Fireball' at\n a random enemy. <i>(0/4)</i>",
     "type": "MINION"
   },
   {
@@ -97600,7 +97585,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "KARA",
-    "text": "<b>Taunt</b>\n<b>Battlecry:</b>& Draw a Beast, Dragon, and Murloc.",
+    "text": "<b>Taunt</b>\n<b>Battlecry:</b> Draw a Beast, Dragon, and Murloc.",
     "type": "MINION"
   },
   {
@@ -97691,7 +97676,7 @@
     ],
     "rarity": "COMMON",
     "set": "KARA",
-    "text": "<b>Battlecry:</b>& Add a random card from another class to your hand.",
+    "text": "<b>Battlecry:</b> Add a random card from another class to your hand.",
     "type": "MINION"
   },
   {
@@ -99248,7 +99233,7 @@
     ],
     "rarity": "COMMON",
     "set": "LOE",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a\n1-Cost card.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a\n1-Cost card.",
     "type": "MINION"
   },
   {
@@ -99362,7 +99347,7 @@
     ],
     "rarity": "COMMON",
     "set": "LOE",
-    "text": "<b>Battlecry:</b> If you control another Mech,& <b>Discover</b> a Mech.",
+    "text": "<b>Battlecry:</b> If you control another Mech, <b>Discover</b> a Mech.",
     "type": "MINION"
   },
   {
@@ -99928,7 +99913,7 @@
     "rarity": "COMMON",
     "set": "LOOTAPALOOZA",
     "techLevel": 1,
-    "text": "<b>Taunt</b>\n<b>Battlecry:</b>& Deal 2 damage to your hero.",
+    "text": "<b>Taunt</b>\n<b>Battlecry:</b> Deal 2 damage to your hero.",
     "type": "MINION"
   },
   {
@@ -101689,7 +101674,7 @@
     ],
     "rarity": "EPIC",
     "set": "LOOTAPALOOZA",
-    "text": "[x]<b>Taunt</b>\n <b>Deathrattle:</b>& Summon three\n1/3 Demons with <b>Taunt</b>.",
+    "text": "[x]<b>Taunt</b>\n <b>Deathrattle:</b> Summon three\n1/3 Demons with <b>Taunt</b>.",
     "type": "MINION"
   },
   {
@@ -101980,7 +101965,7 @@
     ],
     "rarity": "COMMON",
     "set": "LOOTAPALOOZA",
-    "text": "<b>Deathrattle:</b>& Gain 3 Armor.",
+    "text": "<b>Deathrattle:</b> Gain 3 Armor.",
     "type": "MINION"
   },
   {
@@ -103398,7 +103383,7 @@
     ],
     "rarity": "RARE",
     "set": "CATACLYSM",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Get a random\n  Dragon. It costs (2) less.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Get a random\n  Dragon. It costs (2) less.",
     "type": "MINION"
   },
   {
@@ -103474,7 +103459,7 @@
     "name": "Spiritspeaker",
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "<b>Battlecry:</b>& Choose an Animal Companion to summon.",
+    "text": "<b>Battlecry:</b> Choose an Animal Companion to summon.",
     "type": "MINION"
   },
   {
@@ -103581,7 +103566,6 @@
     "artist": "BOSi Studio",
     "cardClass": "MAGE",
     "collectible": true,
-    "collectionText": "[x]Deal ${0} damage to a\nrandom enemy minion,\n{1} times. Excess damage\nhits the enemy hero.",
     "cost": 4,
     "dbfId": 123495,
     "flavor": "When you gotta go, you gotta go.",
@@ -103594,7 +103578,7 @@
     "rarity": "EPIC",
     "set": "CATACLYSM",
     "spellSchool": "ARCANE",
-    "text": "[x]Deal ${0} damage to a\nrandom enemy minion.\nExcess damage hits\nthe enemy hero.",
+    "text": "[x]Deal $4 damage to a\nrandom enemy minion.\nExcess damage hits\nthe enemy hero.",
     "type": "SPELL"
   },
   {
@@ -103622,7 +103606,6 @@
     "artist": "BOSi Studio",
     "cardClass": "MAGE",
     "collectible": true,
-    "collectionText": "Summon a random\n{0}-Cost minion,\n{1} times.",
     "cost": 5,
     "dbfId": 123504,
     "flavor": "This crystal has healing properties.... and this crystal summons an army of minions.",
@@ -103632,7 +103615,7 @@
     "rarity": "RARE",
     "set": "CATACLYSM",
     "spellSchool": "ARCANE",
-    "text": "[x]Summon a random\n{0}-Cost minion.",
+    "text": "[x]Summon a random\n6-Cost minion.",
     "type": "SPELL"
   },
   {
@@ -103659,7 +103642,6 @@
     "artist": "Kevin Sidharta",
     "cardClass": "MAGE",
     "collectible": true,
-    "collectionText": "[x]Draw {1} cards.\nThey cost ({0}) less.",
     "cost": 2,
     "dbfId": 123508,
     "flavor": "Sometimes I just paint purple lines on the ground and call it a Leyline.",
@@ -103669,7 +103651,7 @@
     "rarity": "COMMON",
     "set": "CATACLYSM",
     "spellSchool": "ARCANE",
-    "text": "[x]Draw a card.\nIt costs ({0}) less.",
+    "text": "[x]Draw a card.\nIt costs (1) less.",
     "type": "SPELL"
   },
   {
@@ -103732,7 +103714,7 @@
     "name": "Brash Battlemaster",
     "rarity": "RARE",
     "set": "CATACLYSM",
-    "text": "[x]<b>Rush</b>\n <b>Deathrattle:</b>& Give your\nSilver Hand Recruits\n+1 Attack this game.",
+    "text": "[x]<b>Rush</b>\n <b>Deathrattle:</b> Give your\nSilver Hand Recruits\n+1 Attack this game.",
     "type": "MINION"
   },
   {
@@ -103797,7 +103779,7 @@
     "name": "Emboldening Blade",
     "rarity": "COMMON",
     "set": "CATACLYSM",
-    "text": "[x]<b>Battlecry:</b>& Give your\nSilver Hand Recruits\n+1/+1 this game.",
+    "text": "[x]<b>Battlecry:</b> Give your\nSilver Hand Recruits\n+1/+1 this game.",
     "type": "WEAPON"
   },
   {
@@ -104940,7 +104922,7 @@
     ],
     "rarity": "RARE",
     "set": "EXPERT1",
-    "text": "After you cast a spell,& deal 1 damage to ALL minions.",
+    "text": "After you cast a spell, deal 1 damage to ALL minions.",
     "type": "MINION"
   },
   {
@@ -104959,7 +104941,7 @@
     "name": "Doomsayer",
     "rarity": "EPIC",
     "set": "EXPERT1",
-    "text": "At the start of your turn,& destroy ALL minions.",
+    "text": "At the start of your turn, destroy ALL minions.",
     "type": "MINION"
   },
   {
@@ -105358,7 +105340,7 @@
     ],
     "rarity": "RARE",
     "set": "RETURN_OF_THE_LICH_KING",
-    "text": "<b>Combo:</b> Gain +2/+2.\n<b>Infuse ({0}):</b> Gain +3/+3. <b>Manathirst ({1}):</b> Gain +4/+4.",
+    "text": "<b>Combo:</b> Gain +2/+2.\n<b>Infuse (2):</b> Gain +3/+3. <b>Manathirst (8):</b> Gain +4/+4.",
     "type": "MINION"
   },
   {
@@ -105868,7 +105850,7 @@
     ],
     "rarity": "COMMON",
     "set": "RETURN_OF_THE_LICH_KING",
-    "text": "After your hero attacks,& gain 4 Armor and\ndraw a card.",
+    "text": "After your hero attacks, gain 4 Armor and\ndraw a card.",
     "type": "MINION"
   },
   {
@@ -105925,7 +105907,6 @@
     "attack": 11,
     "cardClass": "NEUTRAL",
     "collectible": true,
-    "collectionText": "[x]<b>Taunt</b>. Your even-Cost\ncards cost (2) less. <i>(Swaps\npolarity each turn!)</i>",
     "cost": 10,
     "dbfId": 86722,
     "elite": true,
@@ -106267,7 +106248,7 @@
     "name": "Hammer of Twilight",
     "rarity": "EPIC",
     "set": "OG",
-    "text": "<b>Deathrattle:</b>& Summon a 4/2 Elemental.",
+    "text": "<b>Deathrattle:</b> Summon a 4/2 Elemental.",
     "type": "WEAPON"
   },
   {
@@ -108655,7 +108636,7 @@
     ],
     "rarity": "RARE",
     "set": "OG",
-    "text": "<b>Deathrattle:</b>& Get a\nrandom card <i>(from your\nopponent's class)</i>.",
+    "text": "<b>Deathrattle:</b> Get a\nrandom card <i>(from your\nopponent's class)</i>.",
     "type": "MINION"
   },
   {
@@ -109213,7 +109194,7 @@
     ],
     "rarity": "RARE",
     "set": "ALTERAC_VALLEY",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a\nHoly spell.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a\nHoly spell.",
     "type": "MINION"
   },
   {
@@ -110167,7 +110148,7 @@
     "name": "Maze Guide",
     "rarity": "COMMON",
     "set": "REVENDRETH",
-    "text": "<b>Battlecry</b>:& Summon a random 2-Cost minion.",
+    "text": "<b>Battlecry</b>: Summon a random 2-Cost minion.",
     "type": "MINION"
   },
   {
@@ -110503,7 +110484,7 @@
     "name": "Huntsman Altimor",
     "rarity": "LEGENDARY",
     "set": "REVENDRETH",
-    "text": "[x]<b>Battlecry:</b> Summon a\nGargon Companion.\n<b>Infuse ({0}):</b> Summon another.\n <b>Infuse ({1}):</b> And another!",
+    "text": "[x]<b>Battlecry:</b> Summon a\nGargon Companion.\n<b>Infuse (4):</b> Summon another.\n <b>Infuse (8):</b> And another!",
     "type": "MINION"
   },
   {
@@ -110961,6 +110942,7 @@
     "attack": 6,
     "cardClass": "MAGE",
     "collectible": true,
+    "collectionText": "[x]<b>Battlecry:</b> Resurrect your \nVolatile Skeletons. Any that \ncan't fit on the battlefield \ninstantly explode! ",
     "cost": 8,
     "dbfId": 78394,
     "elite": true,
@@ -110977,7 +110959,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "REVENDRETH",
-    "text": "[x]<b>Battlecry:</b> Resurrect your \nVolatile Skeletons. Any that \ncan't fit on the battlefield \ninstantly explode! 0",
+    "text": "[x]<b>Battlecry:</b> Resurrect your \nVolatile Skeletons. Any that \ncan't fit on the battlefield \ninstantly explode! <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -112528,7 +112510,7 @@
       "unholy": 2
     },
     "set": "CORE",
-    "text": "[x]At the end of your turn,&\nraise a <b>Corpse</b> as a 1/3\n  Risen Footman with <b>Taunt</b>.  ",
+    "text": "[x]At the end of your turn,\nraise a <b>Corpse</b> as a 1/3\n  Risen Footman with <b>Taunt</b>.  ",
     "type": "MINION"
   },
   {
@@ -112602,7 +112584,7 @@
       "unholy": 0
     },
     "set": "PATH_OF_ARTHAS",
-    "text": "<b>Battlecry:</b> Spend a\n<b>Corpse</b> to& <b>Discover</b> a\nBlood Rune card.~GAMEPLAY ASPROXY RLK 066",
+    "text": "<b>Battlecry:</b> Spend a\n<b>Corpse</b> to <b>Discover</b> a\nBlood Rune card.",
     "type": "MINION"
   },
   {
@@ -112797,7 +112779,7 @@
       "unholy": 0
     },
     "set": "PATH_OF_ARTHAS",
-    "text": "[x]After you cast a spell,&\ndeal 1 damage to two\nrandom enemies.",
+    "text": "[x]After you cast a spell,\ndeal 1 damage to two\nrandom enemies.",
     "type": "MINION"
   },
   {
@@ -113602,7 +113584,7 @@
       "unholy": 0
     },
     "set": "CORE",
-    "text": "<b>Reborn</b>\n<b>Battlecry and Deathrattle:</b>& Deal 2 damage to a random enemy.",
+    "text": "<b>Reborn</b>\n<b>Battlecry and Deathrattle:</b> Deal 2 damage to a random enemy.",
     "type": "MINION"
   },
   {
@@ -113830,7 +113812,7 @@
       "unholy": 0
     },
     "set": "CORE",
-    "text": "<b>Deathrattle:</b>& Draw a\nFrost spell.",
+    "text": "<b>Deathrattle:</b> Draw a\nFrost spell.",
     "type": "MINION"
   },
   {
@@ -114997,7 +114979,7 @@
     ],
     "rarity": "EPIC",
     "set": "RETURN_OF_THE_LICH_KING",
-    "text": "[x]<b>Rush</b>\n<b>Battlecry and Deathrattle:</b>&\nGain 6 Armor.",
+    "text": "[x]<b>Rush</b>\n<b>Battlecry and Deathrattle:</b>\nGain 6 Armor.",
     "type": "MINION"
   },
   {
@@ -115167,7 +115149,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "<b>Battlecry and Deathrattle:</b>& Draw a card.",
+    "text": "<b>Battlecry and Deathrattle:</b> Draw a card.",
     "type": "MINION"
   },
   {
@@ -115339,7 +115321,7 @@
     ],
     "rarity": "COMMON",
     "set": "CORE",
-    "text": "[x]<b>Taunt</b>, <b>Lifesteal</b>\nAt the end of your turn,&\nattack the lowest Health\nenemy.",
+    "text": "[x]<b>Taunt</b>, <b>Lifesteal</b>\nAt the end of your turn,\nattack the lowest Health\nenemy.",
     "type": "MINION"
   },
   {
@@ -115653,7 +115635,7 @@
     "name": "Crystalsmith Cultist",
     "rarity": "COMMON",
     "set": "RETURN_OF_THE_LICH_KING",
-    "text": "<b>Battlecry:</b> If you're\nholding a Shadow spell,& gain +1/+1.",
+    "text": "<b>Battlecry:</b> If you're\nholding a Shadow spell, gain +1/+1.",
     "type": "MINION"
   },
   {
@@ -115747,7 +115729,7 @@
     ],
     "set": "RETURN_OF_THE_LICH_KING",
     "spellSchool": "ARCANE",
-    "text": "[x]Summon $1 4/4 Lynxes\nwith <b>Rush</b> <i>(improved by\n<b>Spell Damage</b>)</i>.",
+    "text": "[x]Summon $1 4/4 Lynx\nwith <b>Rush</b> <i>(improved by\n<b>Spell Damage</b>)</i>.",
     "type": "SPELL"
   },
   {
@@ -119311,7 +119293,7 @@
     ],
     "set": "SCHOLOMANCE",
     "spellSchool": "ARCANE",
-    "text": "Draw $1 cards <i>(improved by <b>Spell Damage</b>)</i>.",
+    "text": "Draw $1 card <i>(improved by <b>Spell Damage</b>)</i>.",
     "type": "SPELL"
   },
   {
@@ -120426,7 +120408,7 @@
       "RUSH"
     ],
     "set": "SCHOLOMANCE",
-    "text": "<b>Battlecry:</b> For each Soul Fragment in your deck, summon a 3/3 Soul with <b>Rush</b>.@ <i>(@)</i>",
+    "text": "<b>Battlecry:</b> For each Soul Fragment in your deck, summon a 3/3 Soul with <b>Rush</b>. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -120633,7 +120615,7 @@
     "name": "Cult Neophyte",
     "rarity": "RARE",
     "set": "SCHOLOMANCE",
-    "text": "<b>Battlecry:</b>& Your opponent's spells cost (1) more next turn.",
+    "text": "<b>Battlecry:</b> Your opponent's spells cost (1) more next turn.",
     "type": "MINION"
   },
   {
@@ -121717,7 +121699,7 @@
     ],
     "rarity": "COMMON",
     "set": "STORMWIND",
-    "text": "[x]<b>Tradeable</b>\n<b>Battlecry:</b>& Destroy your\nopponent's weapon.",
+    "text": "[x]<b>Tradeable</b>\n<b>Battlecry:</b> Destroy your\nopponent's weapon.",
     "type": "MINION"
   },
   {
@@ -121780,7 +121762,7 @@
     ],
     "rarity": "EPIC",
     "set": "STORMWIND",
-    "text": "[x]<b>Deathrattle:</b> If you had 10\nElwynn Boars die this game,\nequip a 15/3 Sword of a\n     Thousand Truths.@ <i>(@/10)</i>    ",
+    "text": "[x]<b>Deathrattle:</b> If you had 10\nElwynn Boars die this game,\nequip a 15/3 Sword of a\n     Thousand Truths. <i>(0/10)</i>    ",
     "type": "MINION"
   },
   {
@@ -122286,7 +122268,7 @@
     "name": "Grand Magus Antonidas",
     "rarity": "LEGENDARY",
     "set": "STORMWIND",
-    "text": "[x]<b>Battlecry:</b> If you've cast a\nFire spell on each of your last\nthree turns, cast 3 Fireballs at\n   random enemies.@ <i>(@/3)</i>",
+    "text": "[x]<b>Battlecry:</b> If you've cast a\nFire spell on each of your last\nthree turns, cast 3 Fireballs at\n   random enemies. <i>(0/3)</i>",
     "type": "MINION"
   },
   {
@@ -124366,7 +124348,7 @@
     "name": "Farseer Wo",
     "rarity": "LEGENDARY",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Elusive</b>\nAfter you cast a spell,&\n<b>Discover</b> a Nature spell\nfrom the past.",
+    "text": "[x]<b>Elusive</b>\nAfter you cast a spell,\n<b>Discover</b> a Nature spell\nfrom the past.",
     "type": "MINION"
   },
   {
@@ -124490,7 +124472,7 @@
     ],
     "rarity": "RARE",
     "set": "TIME_TRAVEL",
-    "text": "<b>Battlecry:</b> If you control\nan Aura,& deal 3 damage\nto all enemies.",
+    "text": "<b>Battlecry:</b> If you control\nan Aura, deal 3 damage\nto all enemies.",
     "type": "MINION"
   },
   {
@@ -124533,7 +124515,7 @@
       "IMMUNE"
     ],
     "set": "TIME_TRAVEL",
-    "text": "<b>Outcast:</b>& Your hero is <b>Immune</b> until your\nnext turn.",
+    "text": "<b>Outcast:</b> Your hero is <b>Immune</b> until your\nnext turn.",
     "type": "MINION"
   },
   {
@@ -124816,7 +124798,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Taunt</b>\n<b>Deathrattle:</b>& Get a random <b>Rewind</b> card.",
+    "text": "<b>Taunt</b>\n<b>Deathrattle:</b> Get a random <b>Rewind</b> card.",
     "type": "MINION"
   },
   {
@@ -124854,7 +124836,7 @@
     "name": "Disciple of the Dove",
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Battlecry:</b> Draw a minion.& Give minions in your hand +2 Health.",
+    "text": "<b>Battlecry:</b> Draw a minion. Give minions in your hand +2 Health.",
     "type": "MINION"
   },
   {
@@ -124921,7 +124903,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Deathrattle:</b>& Get a\nrandom 5-Cost minion from the past.",
+    "text": "<b>Deathrattle:</b> Get a\nrandom 5-Cost minion from the past.",
     "type": "MINION"
   },
   {
@@ -125099,7 +125081,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Battlecry:</b> Gain +1 Health\nfor each turn you've taken\nthis game.@ <i>(@ turns)</i>",
+    "text": "[x]<b>Battlecry:</b> Gain +1 Health\nfor each turn you've taken\nthis game. <i>(0 turns)</i>",
     "type": "MINION"
   },
   {
@@ -125118,7 +125100,7 @@
     "name": "Dangerous Variant",
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "At the start of your turn,& transform into a random 5-Cost minion.",
+    "text": "At the start of your turn, transform into a random 5-Cost minion.",
     "type": "MINION"
   },
   {
@@ -125142,7 +125124,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Rush</b>\nAfter this minion survives\ndamage,& swap its stats.",
+    "text": "[x]<b>Rush</b>\nAfter this minion survives\ndamage, swap its stats.",
     "type": "MINION"
   },
   {
@@ -125166,7 +125148,7 @@
     ],
     "rarity": "RARE",
     "set": "TIME_TRAVEL",
-    "text": "<b>Rush</b>\n<b>Battlecry:</b>& Double this minion's Attack.",
+    "text": "<b>Rush</b>\n<b>Battlecry:</b> Double this minion's Attack.",
     "type": "MINION"
   },
   {
@@ -125190,7 +125172,7 @@
     ],
     "rarity": "EPIC",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b>& Summon a\nrandom minion from\nthe past.",
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Summon a\nrandom minion from\nthe past.",
     "type": "MINION"
   },
   {
@@ -125346,7 +125328,7 @@
     "name": "Living Paradox",
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Elusive</b>\n<b>Battlecry:</b>& Summon two\n2/1 Living Paradoxes with <b>Elusive</b>.",
+    "text": "<b>Elusive</b>\n<b>Battlecry:</b> Summon two\n2/1 Living Paradoxes with <b>Elusive</b>.",
     "type": "MINION"
   },
   {
@@ -125412,7 +125394,7 @@
       "TAUNT"
     ],
     "set": "TIME_TRAVEL",
-    "text": "<b>Battlecry:</b> If you're holding a Dragon,& gain <b>Taunt</b> and <b>Divine Shield</b>.",
+    "text": "<b>Battlecry:</b> If you're holding a Dragon, gain <b>Taunt</b> and <b>Divine Shield</b>.",
     "type": "MINION"
   },
   {
@@ -125484,7 +125466,7 @@
     "name": "Hourglass Attendant",
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Divine Shield</b>\nAt the end of your turn,&\ngive all minions in your\nhand +1/+1.",
+    "text": "[x]<b>Divine Shield</b>\nAt the end of your turn,\ngive all minions in your\nhand +1/+1.",
     "type": "MINION"
   },
   {
@@ -125545,7 +125527,7 @@
     "name": "Chromie",
     "rarity": "LEGENDARY",
     "set": "TIME_TRAVEL",
-    "text": "<b>Deathrattle:</b> Draw another copy of cards you've played this game.@ <i>(@ cards)</i>",
+    "text": "<b>Deathrattle:</b> Draw another copy of cards you've played this game. <i>(0 cards)</i>",
     "type": "MINION"
   },
   {
@@ -125621,7 +125603,7 @@
     "name": "Primordial Overseer",
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Battlecry:</b> If you've cast a\nNature spell while holding\nthis,& gain +1/+1 and\ndraw a card.",
+    "text": "[x]<b>Battlecry:</b> If you've cast a\nNature spell while holding\nthis, gain +1/+1 and\ndraw a card.",
     "type": "MINION"
   },
   {
@@ -125762,7 +125744,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "At the end of your turn,& give your other minions +1 Health.",
+    "text": "At the end of your turn, give your other minions +1 Health.",
     "type": "MINION"
   },
   {
@@ -125970,7 +125952,7 @@
     "name": "Time-Lost Glaive",
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Deathrattle:</b>& Get a random Demon\nfrom the past.",
+    "text": "<b>Deathrattle:</b> Get a random Demon\nfrom the past.",
     "type": "WEAPON"
   },
   {
@@ -126075,7 +126057,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Battlecry:</b>& Draw until you have 3 cards.",
+    "text": "<b>Battlecry:</b> Draw until you have 3 cards.",
     "type": "MINION"
   },
   {
@@ -126112,7 +126094,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Deathrattle:</b>& Destroy a random enemy minion.",
+    "text": "<b>Deathrattle:</b> Destroy a random enemy minion.",
     "type": "MINION"
   },
   {
@@ -126137,7 +126119,7 @@
     ],
     "rarity": "COMMON",
     "set": "TIME_TRAVEL",
-    "text": "<b>Rush</b>, <b>Elusive</b>\n<b>Battlecry:</b>& Summon a\ncopy of this.",
+    "text": "<b>Rush</b>, <b>Elusive</b>\n<b>Battlecry:</b> Summon a\ncopy of this.",
     "type": "MINION"
   },
   {
@@ -126267,7 +126249,7 @@
       "unholy": 0
     },
     "set": "TIME_TRAVEL",
-    "text": "<b>Deathrattle:</b>& Get a random\n<b>Legendary</b> minion. Reduce its Cost by (1).",
+    "text": "<b>Deathrattle:</b> Get a random\n<b>Legendary</b> minion. Reduce its Cost by (1).",
     "type": "MINION"
   },
   {
@@ -127021,7 +127003,7 @@
     ],
     "rarity": "EPIC",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b>& Gain +2/+2 for\neach damaged minion.",
+    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b> Gain +2/+2 for\neach damaged minion.",
     "type": "MINION"
   },
   {
@@ -127041,7 +127023,7 @@
     "name": "Undefeated Champion",
     "rarity": "RARE",
     "set": "TIME_TRAVEL",
-    "text": "[x]<b>Rush</b>. <b>Battlecry:</b>& Fill your\nopponent's board with\n  random 1-Cost minions.",
+    "text": "[x]<b>Rush</b>. <b>Battlecry:</b> Fill your\nopponent's board with\n  random 1-Cost minions.",
     "type": "MINION"
   },
   {
@@ -127516,7 +127498,7 @@
     ],
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Deathrattle:</b>& Summon a 2/1 Sizzling Cinder.",
+    "text": "<b>Deathrattle:</b> Summon a 2/1 Sizzling Cinder.",
     "type": "MINION"
   },
   {
@@ -127539,7 +127521,7 @@
     ],
     "rarity": "EPIC",
     "set": "THE_LOST_CITY",
-    "text": "<b>Deathrattle:</b> Draw a spell. <b>Kindred:</b>& Summon a copy of this.",
+    "text": "<b>Deathrattle:</b> Draw a spell. <b>Kindred:</b> Summon a copy of this.",
     "type": "MINION"
   },
   {
@@ -127639,7 +127621,7 @@
     "name": "Ravenous Flock",
     "rarity": "RARE",
     "set": "THE_LOST_CITY",
-    "text": "At the start of your next turn,& summon three 2/1 Hatchlings.",
+    "text": "At the start of your next turn, summon three 2/1 Hatchlings.",
     "type": "SPELL"
   },
   {
@@ -127661,7 +127643,7 @@
       "TAUNT"
     ],
     "set": "THE_LOST_CITY",
-    "text": "[x]<b>Battlecry:</b>& Give your\nother minions with 2 or less\nAttack +1/+1 and <b>Taunt</b>.",
+    "text": "[x]<b>Battlecry:</b> Give your\nother minions with 2 or less\nAttack +1/+1 and <b>Taunt</b>.",
     "type": "MINION"
   },
   {
@@ -127729,7 +127711,7 @@
     "name": "Skyscreamer Eggs",
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Deathrattle:</b>& Summon four 2/1 Hatchlings.",
+    "text": "<b>Deathrattle:</b> Summon four 2/1 Hatchlings.",
     "type": "MINION"
   },
   {
@@ -127990,7 +127972,7 @@
     ],
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Deathrattle:</b>& Deal 2 damage randomly split among all enemies.",
+    "text": "<b>Deathrattle:</b> Deal 2 damage randomly split among all enemies.",
     "type": "MINION"
   },
   {
@@ -128094,7 +128076,7 @@
     "name": "Tortollan Storyteller",
     "rarity": "EPIC",
     "set": "THE_LOST_CITY",
-    "text": "[x]At the end of your turn,&\ngive +1/+1 to each friendly\nminion of a different type.",
+    "text": "[x]At the end of your turn,\ngive +1/+1 to each friendly\nminion of a different type.",
     "type": "MINION"
   },
   {
@@ -128140,7 +128122,7 @@
       "DIVINE_SHIELD"
     ],
     "set": "THE_LOST_CITY",
-    "text": "After you cast a spell,&\ngain <b>Divine Shield</b>.",
+    "text": "After you cast a spell,\ngain <b>Divine Shield</b>.",
     "type": "MINION"
   },
   {
@@ -128161,7 +128143,7 @@
     "name": "Loh, the Living Legend",
     "rarity": "LEGENDARY",
     "set": "THE_LOST_CITY",
-    "text": "<b>Battlecry:</b>& Your minions cost (5) this game.",
+    "text": "<b>Battlecry:</b> Your minions cost (5) this game.",
     "type": "MINION"
   },
   {
@@ -128304,7 +128286,7 @@
     ],
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Battlecry:</b>& Get a 1-Cost\nRock that deals $3 damage.",
+    "text": "<b>Battlecry:</b> Get a 1-Cost\nRock that deals $3 damage.",
     "type": "MINION"
   },
   {
@@ -128354,7 +128336,7 @@
       "RUSH"
     ],
     "set": "THE_LOST_CITY",
-    "text": "<b>Kindred:</b>& Summon two\n1/1 Murlocs with <b>Rush</b>.",
+    "text": "<b>Kindred:</b> Summon two\n1/1 Murlocs with <b>Rush</b>.",
     "type": "MINION"
   },
   {
@@ -128618,7 +128600,7 @@
       "TAUNT"
     ],
     "set": "THE_LOST_CITY",
-    "text": "[x]<b>Reborn</b>\n<b>Deathrattle:</b>& Summon a 2/2\nUndead Beast with <b>Taunt</b>.",
+    "text": "[x]<b>Reborn</b>\n<b>Deathrattle:</b> Summon a 2/2\nUndead Beast with <b>Taunt</b>.",
     "type": "MINION"
   },
   {
@@ -128702,7 +128684,7 @@
     "name": "Spelunker",
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Battlecry:</b>& Your next <b>Temporary</b> card costs\n(2) less.",
+    "text": "<b>Battlecry:</b> Your next <b>Temporary</b> card costs\n(2) less.",
     "type": "MINION"
   },
   {
@@ -128805,7 +128787,7 @@
     "name": "Scrappy Scavenger",
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "[x]<b>Battlecry:</b>& <b>Discover</b> a\ncard with Cost equal to your\nremaining Mana Crystals.",
+    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a\ncard with Cost equal to your\nremaining Mana Crystals.",
     "type": "MINION"
   },
   {
@@ -128969,7 +128951,7 @@
     ],
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Deathrattle:</b>& Get two random <b>Temporary</b>\n2-Cost minions.",
+    "text": "<b>Deathrattle:</b> Get two random <b>Temporary</b>\n2-Cost minions.",
     "type": "MINION"
   },
   {
@@ -129007,7 +128989,7 @@
     "name": "Axe of the Forefathers",
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "After your hero attacks,& deal 1 damage to all minions.",
+    "text": "After your hero attacks, deal 1 damage to all minions.",
     "type": "WEAPON"
   },
   {
@@ -129027,7 +129009,7 @@
     "name": "Deathrot Maw",
     "rarity": "RARE",
     "set": "THE_LOST_CITY",
-    "text": "<b>Taunt</b>\n<b>Deathrattle:</b>& Summon a random Fel Beast.",
+    "text": "<b>Taunt</b>\n<b>Deathrattle:</b> Summon a random Fel Beast.",
     "type": "MINION"
   },
   {
@@ -129051,7 +129033,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "THE_LOST_CITY",
-    "text": "[x]At the end of your turn,&\nset the Attack and Health of\nall enemy minions to 1.",
+    "text": "[x]At the end of your turn,\nset the Attack and Health of\nall enemy minions to 1.",
     "type": "MINION"
   },
   {
@@ -129287,7 +129269,7 @@
     "name": "Opu the Unseen",
     "rarity": "LEGENDARY",
     "set": "THE_LOST_CITY",
-    "text": "<b><b>Stealth</b>.</b> <b>Battlecry, Combo,\nand Deathrattle:</b>& Cast\n'Fan of Knives'.",
+    "text": "<b><b>Stealth</b>.</b> <b>Battlecry, Combo,\nand Deathrattle:</b> Cast\n'Fan of Knives'.",
     "type": "MINION"
   },
   {
@@ -129413,7 +129395,7 @@
     "rarity": "RARE",
     "set": "THE_LOST_CITY",
     "targetingArrowText": "Deal 2 damage to an enemy minion.",
-    "text": "<b>Battlecry:</b> Deal 2 damage to an enemy minion. If it dies,& gain 5 Armor.",
+    "text": "<b>Battlecry:</b> Deal 2 damage to an enemy minion. If it dies, gain 5 Armor.",
     "type": "MINION"
   },
   {
@@ -129486,7 +129468,7 @@
     "name": "Stonecarver",
     "rarity": "EPIC",
     "set": "THE_LOST_CITY",
-    "text": "At the end of your turn,& give another friendly damaged minion +2/+2.",
+    "text": "At the end of your turn, give another friendly damaged minion +2/+2.",
     "type": "MINION"
   },
   {
@@ -129533,7 +129515,7 @@
     ],
     "rarity": "EPIC",
     "set": "THE_LOST_CITY",
-    "text": "<b>Rush</b>. Whenever this takes damage,& get a 1-Cost Gorishi Stinger.",
+    "text": "<b>Rush</b>. Whenever this takes damage, get a 1-Cost Gorishi Stinger.",
     "type": "MINION"
   },
   {
@@ -129654,7 +129636,7 @@
     "name": "Twilight Mender",
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Deathrattle:</b>& Get a random Holy and Shadow spell.",
+    "text": "<b>Deathrattle:</b> Get a random Holy and Shadow spell.",
     "type": "MINION"
   },
   {
@@ -129808,7 +129790,7 @@
     "name": "Dinositter",
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "[x]At the end of your\nturn,& reduce the Cost\nof a random Beast in\nyour hand by (1).",
+    "text": "[x]At the end of your\nturn, reduce the Cost\nof a random Beast in\nyour hand by (1).",
     "type": "MINION"
   },
   {
@@ -130000,7 +129982,7 @@
       "RUSH"
     ],
     "set": "THE_LOST_CITY",
-    "text": "After your hero attacks,& summon a 2/1 Grub with <b>Rush</b>.",
+    "text": "After your hero attacks, summon a 2/1 Grub with <b>Rush</b>.",
     "type": "WEAPON"
   },
   {
@@ -130059,7 +130041,7 @@
     ],
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Stealth</b>\nAfter this attacks,&\ndeal 2 damage to the\nenemy hero.",
+    "text": "<b>Stealth</b>\nAfter this attacks,\ndeal 2 damage to the\nenemy hero.",
     "type": "MINION"
   },
   {
@@ -130176,7 +130158,7 @@
     ],
     "rarity": "COMMON",
     "set": "THE_LOST_CITY",
-    "text": "<b>Rush</b>\n<b>Kindred</b>:& Give your hero\n+5 Attack this turn.",
+    "text": "<b>Rush</b>\n<b>Kindred</b>: Give your hero\n+5 Attack this turn.",
     "type": "MINION"
   },
   {
@@ -130241,7 +130223,7 @@
     "name": "Staff of the Endbringer",
     "rarity": "LEGENDARY",
     "set": "EVENT",
-    "text": "<b>Deathrattle:</b>& Destroy all minions.",
+    "text": "<b>Deathrattle:</b> Destroy all minions.",
     "type": "WEAPON"
   },
   {
@@ -136060,7 +136042,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "TROLL",
-    "text": "<b>Rush</b>. <b>Battlecry:</b>& Fill your hand with 1/1 Lynxes\nthat have <b>Rush</b>.",
+    "text": "<b>Rush</b>. <b>Battlecry:</b> Fill your hand with 1/1 Lynxes\nthat have <b>Rush</b>.",
     "type": "MINION"
   },
   {
@@ -137257,7 +137239,6 @@
     "attack": 2,
     "cardClass": "MAGE",
     "collectible": true,
-    "collectionText": "[x]After you cast a spell,\nrefresh two Mana Crystals.\n<i>(Then switch to Naga!)</i>",
     "cost": 4,
     "dbfId": 71996,
     "flavor": "Refresh the rainbow.",
@@ -138093,7 +138074,7 @@
     ],
     "rarity": "LEGENDARY",
     "set": "THE_SUNKEN_CITY",
-    "text": "[x]<b>Battlecry:</b> Refresh an empty\nMana Crystal for each spell\n   you've cast this turn.@ <i>(@)</i>",
+    "text": "[x]<b>Battlecry:</b> Refresh an empty\nMana Crystal for each spell\n   you've cast this turn. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -139920,7 +139901,7 @@
     ],
     "rarity": "RARE",
     "set": "TITANS",
-    "text": "[x]<b>Battlecry:</b> Draw a card.\nRepeat for each Elemental\nyou played last turn.@ <i>(@)</i>",
+    "text": "[x]<b>Battlecry:</b> Draw a card.\nRepeat for each Elemental\nyou played last turn. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -140016,7 +139997,7 @@
     "name": "Elemental Inspiration",
     "rarity": "EPIC",
     "set": "TITANS",
-    "text": "[x]For each spell school\nyou have cast this game,\nsummon a 4/5 Vortex with\na random <b>Bonus Effect</b>.@ <i>(@)</i>",
+    "text": "[x]For each spell school\nyou have cast this game,\nsummon a 4/5 Vortex with\na random <b>Bonus Effect</b>. <i>(0)</i>",
     "type": "SPELL"
   },
   {
@@ -141287,7 +141268,7 @@
       "RUSH"
     ],
     "set": "TITANS",
-    "text": "Whenever you draw a card,& summon a 1/1 Demon with <b>Rush</b>.",
+    "text": "Whenever you draw a card, summon a 1/1 Demon with <b>Rush</b>.",
     "type": "MINION"
   },
   {
@@ -141630,7 +141611,7 @@
     ],
     "rarity": "EPIC",
     "set": "TITANS",
-    "text": "[x]<b>Lifesteal</b>\nAt the end of your turn,&\n force all enemy minions\nto attack this.",
+    "text": "[x]<b>Lifesteal</b>\nAt the end of your turn,\n force all enemy minions\nto attack this.",
     "type": "MINION"
   },
   {
@@ -141722,7 +141703,7 @@
     ],
     "rarity": "COMMON",
     "set": "TITANS",
-    "text": "At the end of your turn,\nif this didn't attack,&\ndraw 2 cards.",
+    "text": "At the end of your turn,\nif this didn't attack,\ndraw 2 cards.",
     "type": "MINION"
   },
   {
@@ -142139,7 +142120,7 @@
     "name": "Crystal Merchant",
     "rarity": "EPIC",
     "set": "ULDUM",
-    "text": "If you have any unspent Mana at the end of your turn,& draw a card.",
+    "text": "If you have any unspent Mana at the end of your turn, draw a card.",
     "type": "MINION"
   },
   {
@@ -146884,7 +146865,7 @@
     ],
     "rarity": "EPIC",
     "set": "UNGORO",
-    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b>& Deal 2 damage\nto all other minions.",
+    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b> Deal 2 damage\nto all other minions.",
     "type": "MINION"
   },
   {
@@ -147049,7 +147030,7 @@
     ],
     "rarity": "COMMON",
     "set": "UNGORO",
-    "text": "<b>Battlecry:</b>& Add a random Beast to your hand.",
+    "text": "<b>Battlecry:</b> Add a random Beast to your hand.",
     "type": "MINION"
   },
   {
@@ -147757,7 +147738,7 @@
     ],
     "rarity": "EPIC",
     "set": "ISLAND_VACATION",
-    "text": "[x]<b>Battlecry:</b> Summon a\nrandom 5-Cost minion.\n   Repeat for each spell school   \n you've cast this game.@ <i>(@)</i>",
+    "text": "[x]<b>Battlecry:</b> Summon a\nrandom 5-Cost minion.\n   Repeat for each spell school   \n you've cast this game. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -150358,7 +150339,7 @@
     ],
     "rarity": "COMMON",
     "set": "ISLAND_VACATION",
-    "text": "[x]<b>Battlecry:</b> Gain stats equal\nto the damage your hero\n has taken this turn.@ <i>(@)</i>",
+    "text": "[x]<b>Battlecry:</b> Gain stats equal\nto the damage your hero\n has taken this turn. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -158553,7 +158534,7 @@
     ],
     "rarity": "COMMON",
     "set": "THE_BARRENS",
-    "text": "[x]<b>Rush</b>\n<b>Deathrattle:</b>& Deal 1 damage\nto all enemy minions.",
+    "text": "[x]<b>Rush</b>\n<b>Deathrattle:</b> Deal 1 damage\nto all enemy minions.",
     "type": "MINION"
   },
   {
@@ -159748,7 +159729,7 @@
       "TAUNT"
     ],
     "set": "WONDERS",
-    "text": "<b>Battlecry:</b> Summon a{1} {0} <b>Jade Golem</b>. Give it <b>Taunt</b>.",
+    "text": "<b>Battlecry:</b> Summon a{1} {0} <b>Jade Golem</b>. Give it <b>Taunt</b>. ",
     "type": "MINION"
   },
   {
@@ -159907,7 +159888,7 @@
     ],
     "rarity": "COMMON",
     "set": "WONDERS",
-    "text": "<b>Battlecry:</b>& <b>Discover</b> a\n1-Cost card.",
+    "text": "<b>Battlecry:</b> <b>Discover</b> a\n1-Cost card.",
     "type": "MINION"
   },
   {
@@ -161751,7 +161732,7 @@
     ],
     "rarity": "RARE",
     "set": "ISLAND_VACATION",
-    "text": "[x]<b>Battlecry:</b> Draw an\n{0}, {1}, and {2}-Cost card.\n<i>(Numbers dialed randomly\neach turn!)</i>",
+    "text": "[x]<b>Battlecry:</b> Draw an\n8, 8, and 8-Cost card.\n<i>(Numbers dialed randomly\neach turn!)</i>",
     "type": "MINION"
   },
   {
@@ -163046,7 +163027,7 @@
     ],
     "rarity": "COMMON",
     "set": "WILD_WEST",
-    "text": "<b>Taunt</b>. <b>Battlecry:</b>& Give <b>Taunt</b> minions in your hand +2/+2.",
+    "text": "<b>Taunt</b>. <b>Battlecry:</b> Give <b>Taunt</b> minions in your hand +2/+2.",
     "type": "MINION"
   },
   {
@@ -164201,7 +164182,6 @@
     "attack": 1,
     "cardClass": "DEMONHUNTER",
     "collectible": true,
-    "collectionText": "[x]After you cast a spell,\ndeal 2 damage to a random\nenemy and draw a Naga.\n<i>(Then switch!)</i>",
     "cost": 3,
     "dbfId": 100358,
     "flavor": "\"Bullseye… I think.\"",
@@ -164643,7 +164623,7 @@
     ],
     "rarity": "COMMON",
     "set": "WILD_WEST",
-    "text": "[x]<b>Battlecry:</b> Summon a\ncopy of this for each turn\nin a row you've played\nan Elemental.@ <i>(@)</i>",
+    "text": "[x]<b>Battlecry:</b> Summon a\ncopy of this for each turn\nin a row you've played\nan Elemental. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -165985,7 +165965,7 @@
     "rarity": "COMMON",
     "set": "YEAR_OF_THE_DRAGON",
     "techLevel": 1,
-    "text": "[x]<b>Deathrattle:</b>& Give this\nminion's Attack to a random\nfriendly minion.",
+    "text": "[x]<b>Deathrattle:</b> Give this\nminion's Attack to a random\nfriendly minion.",
     "type": "MINION"
   },
   {
@@ -166379,7 +166359,7 @@
     "rarity": "COMMON",
     "set": "TITANS",
     "targetingArrowText": "Deal 1 damage for each card drawn this turn.",
-    "text": "<b>Battlecry:</b> Deal 1 damage for each card you have drawn this turn.@ <i>(@)</i>",
+    "text": "<b>Battlecry:</b> Deal 1 damage for each card you have drawn this turn. <i>(0)</i>",
     "type": "MINION"
   },
   {
@@ -167834,7 +167814,7 @@
     ],
     "rarity": "RARE",
     "set": "DARKMOON_FAIRE",
-    "text": "[x]At the end of your turn,&\ndeal 10 damage to a\nrandom enemy minion.",
+    "text": "[x]At the end of your turn,\ndeal 10 damage to a\nrandom enemy minion.",
     "type": "MINION"
   },
   {

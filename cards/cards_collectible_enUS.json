@@ -8212,7 +8212,7 @@
     "attack": 7,
     "cardClass": "NEUTRAL",
     "collectible": true,
-    "cost": 9,
+    "cost": 10,
     "dbfId": 132547,
     "elite": true,
     "flavor": "\"Reknit\" + \"Norimim\"",
@@ -9526,7 +9526,7 @@
       "RUSH"
     ],
     "set": "BE",
-    "text": "After your hero\nattacks, summon two\n2/2 Elementals with <b>Rush</b>.",
+    "text": "After your hero\nattacks, summon two\n2/1 Elementals with <b>Rush</b>.",
     "type": "WEAPON"
   },
   {
@@ -95366,12 +95366,13 @@
     "id": "JAIL_734",
     "mechanics": [
       "BATTLECRY",
-      "DISCOVER"
+      "DISCOVER",
+      "TAUNT"
     ],
     "name": "Hellraiser",
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "[x]<b>Battlecry:</b> <b>Discover</b> a card\nin your deck. If it's empty,\ngain +4/+4 instead.",
+    "text": "[x]<b>Taunt</b>\n<b>Battlecry:</b> <b>Discover</b> a card\nin your deck. If it's empty,\ngain +4/+4 instead.",
     "type": "MINION"
   },
   {
@@ -95543,7 +95544,7 @@
     "elite": true,
     "flavor": "Maiev believes in scared straight tactics. For most minions, one turn is enough.",
     "health": 3,
-    "howToEarn": "Earnable on <i>Escape from Violet Hold</i> Reward Track.",
+    "howToEarn": "Earnable after collecting 30 different <i>Escape from Violet Hold</i> cards.",
     "howToEarnGolden": "Earnable after purchasing the <i>Escape from Violet Hold</i> Tavern Pass.",
     "id": "JAIL_850",
     "mechanics": [
@@ -126623,7 +126624,7 @@
     "attack": 4,
     "cardClass": "ROGUE",
     "collectible": true,
-    "cost": 5,
+    "cost": 6,
     "dbfId": 120805,
     "elite": true,
     "flavor": "A pirate dragon's favorite workout? Treasure chest day.",

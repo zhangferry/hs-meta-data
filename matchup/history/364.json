@@ -1,0 +1,19 @@
+{
+  "reportNumber": 364,
+  "reportDate": "Thu, 10 Dec 2026 17:00:46 +0000",
+  "source": "vicious_syndicate",
+  "fetchDate": "2026-12-11T01:00:46.563293Z",
+  "archetypes": [],
+  "matrix": [],
+  "rankBrackets": [
+    "legend",
+    "all"
+  ],
+  "imageUrls": {
+    "legend": "https://www.vicioussyndicate.com/wp-content/uploads/DRR364-Winrate-L.png",
+    "all": "https://www.vicioussyndicate.com/wp-content/uploads/DRR364-Winrate-All.png"
+  },
+  "dataQuality": "none",
+  "parseMethod": "failed",
+  "note": "Could not parse structured data. Images available at imageUrls."
+}

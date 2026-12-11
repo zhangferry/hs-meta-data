@@ -8211,7 +8211,7 @@
     "attack": 7,
     "cardClass": "NEUTRAL",
     "collectible": true,
-    "cost": 9,
+    "cost": 10,
     "dbfId": 132547,
     "elite": true,
     "flavor": "“补修”+“隆尔米米”",
@@ -9525,7 +9525,7 @@
       "RUSH"
     ],
     "set": "BE",
-    "text": "在你的英雄攻击后，召唤两个2/2并具有<b>突袭</b>的元素。",
+    "text": "在你的英雄攻击后，召唤两个2/1并具有<b>突袭</b>的元素。",
     "type": "WEAPON"
   },
   {
@@ -19299,7 +19299,7 @@
     "name": "黑血",
     "rarity": "LEGENDARY",
     "set": "CATACLYSM",
-    "text": "<b>巨型+3</b>。在你为一个角色恢复生命值后，随机攻击一个敌方随从。",
+    "text": "<b>巨型+3</b>\n在你为一个角色恢复生命值后，随机攻击一个敌方随从。",
     "type": "MINION"
   },
   {
@@ -95362,12 +95362,13 @@
     "id": "JAIL_734",
     "mechanics": [
       "BATTLECRY",
-      "DISCOVER"
+      "DISCOVER",
+      "TAUNT"
     ],
     "name": "魂狱破坏者",
     "rarity": "EPIC",
     "set": "ESCAPEFROM_VIOLET_HOLD",
-    "text": "<b>战吼：</b>从你的牌库中<b>发现</b>一张牌。如果你的牌库已空，改为获得+4/+4。",
+    "text": "<b>嘲讽</b>。<b>战吼：</b>从你的牌库中<b>发现</b>一张牌。如果你的牌库已空，改为获得+4/+4。",
     "type": "MINION"
   },
   {
@@ -95539,7 +95540,7 @@
     "elite": true,
     "flavor": "玛维坚持采用禁闭威吓手段管理囚犯。对于大多数随从来说，一回合就够了。",
     "health": 3,
-    "howToEarn": "可以在<i>逃离紫罗兰监狱</i>奖励路线中获得该奖励。",
+    "howToEarn": "收集30张不同的<i>逃离紫罗兰监狱</i>卡牌后开放解锁。",
     "howToEarnGolden": "购买<i>逃离紫罗兰监狱</i>炉石通行证后开放解锁。",
     "id": "JAIL_850",
     "mechanics": [
@@ -126619,7 +126620,7 @@
     "attack": 4,
     "cardClass": "ROGUE",
     "collectible": true,
-    "cost": 5,
+    "cost": 6,
     "dbfId": 120805,
     "elite": true,
     "flavor": "海盗龙最喜欢这种箱子了。真箱。",

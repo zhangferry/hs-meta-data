@@ -2,16 +2,16 @@
   "reportNumber": 364,
   "reportDate": "Thu, 10 Dec 2026 17:00:46 +0000",
   "source": "vicious_syndicate",
-  "fetchDate": "2026-12-16T03:24:39.117558Z",
+  "fetchDate": "2026-12-16T18:36:52.169764Z",
   "archetypes": [],
   "matrix": [],
   "rankBrackets": [
-    "all",
-    "legend"
+    "legend",
+    "all"
   ],
   "imageUrls": {
-    "all": "https://www.vicioussyndicate.com/wp-content/uploads/DRR364-Winrate-All.png",
-    "legend": "https://www.vicioussyndicate.com/wp-content/uploads/DRR364-Winrate-L.png"
+    "legend": "https://www.vicioussyndicate.com/wp-content/uploads/DRR364-Winrate-L.png",
+    "all": "https://www.vicioussyndicate.com/wp-content/uploads/DRR364-Winrate-All.png"
   },
   "dataQuality": "none",
   "parseMethod": "failed",

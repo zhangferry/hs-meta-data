@@ -1,17 +1,17 @@
 {
-  "reportNumber": 364,
-  "reportDate": "Thu, 10 Dec 2026 17:00:46 +0000",
+  "reportNumber": 365,
+  "reportDate": "Thu, 24 Dec 2026 17:00:28 +0000",
   "source": "vicious_syndicate",
-  "fetchDate": "2026-12-24T15:20:54.505079Z",
+  "fetchDate": "2026-12-25T15:25:35.927000Z",
   "archetypes": [],
   "matrix": [],
   "rankBrackets": [
-    "all",
-    "legend"
+    "legend",
+    "all"
   ],
   "imageUrls": {
-    "all": "https://www.vicioussyndicate.com/wp-content/uploads/DRR364-Winrate-All.png",
-    "legend": "https://www.vicioussyndicate.com/wp-content/uploads/DRR364-Winrate-L.png"
+    "legend": "https://www.vicioussyndicate.com/wp-content/uploads/DRR365-Winrate-L.png",
+    "all": "https://www.vicioussyndicate.com/wp-content/uploads/DRR365-Winrate-All.png"
   },
   "dataQuality": "none",
   "parseMethod": "failed",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T18:27:06.444011+00:00Z",
+  "lastUpdated": "2026-12-29T16:09:56.746522+00:00Z",
   "version": "1.0.0",
   "sources": {
     "hearthstone_json": "https://api.hearthstonejson.com",
@@ -11,7 +11,7 @@
     "cards_zhCN": 8342,
     "cards_enUS": 8342,
     "archetypes": 780,
-    "meta_deck_entries": 26428,
+    "meta_deck_entries": 26189,
     "matchup_quality": "none",
     "matchup_report": 365
   }
